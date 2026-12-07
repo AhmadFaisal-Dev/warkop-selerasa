@@ -273,3 +273,14 @@ Desain Warkop Selerasa menganut sistem **Flat Elevation murni (`0` drop shadow)*
 4. **Konsistensi Font & Angka:** Pastikan `Inter` & `DM Serif Display` termuat dari Google Fonts, dan seluruh angka harga/waktu memakai `tabular-nums`.
 5. **Dilarang Menginstal Library UI Tambahan:** Jangan menambahkan Bootstrap, MUI, Chakra UI, Ant Design, atau library komponen eksternal lain—seluruh UI dibangun murni dengan Tailwind CSS.
 6. **Konfigurasi Token Otomatis Ikuti Versi Tailwind:** Saat setup proyek, cek versi Tailwind di `package.json` terlebih dahulu—gunakan `tailwind.config.js` (`theme.extend`) untuk **Tailwind v3** atau blok `@theme` di file CSS untuk **Tailwind v4**.
+
+---
+
+## 5. Semantic HTML & Aksesibilitas
+
+1. **Landmark Semantik:** Gunakan tag semantik sesuai fungsinya: `<header>` untuk kepala halaman/bagian, `<nav>` untuk navigasi dan baris chip filter, `<main>` untuk konten utama (**hanya 1 per halaman**), `<section>` untuk pengelompokan blok konten, `<article>` untuk kartu menu/pesanan, dan `<aside>` untuk panel keranjang/ringkasan kasir maupun sidebar desktop.
+2. **Tombol Aksi Wajib `<button>`:** Gunakan `<button type="button">` atau `<button type="submit">` untuk seluruh elemen aksi klik (tombol CTA, chip kategori, ikon aksi, tutup modal). Dilarang menggunakan `<div>` atau `<span>` dengan `onClick`.
+3. **Navigasi Rute dengan `<Link>` / `<a>`:** Gunakan `<Link>` (React Router) atau `<a>` untuk perpindahan halaman/URL, bukan `<button>` kecuali navigasi terjadi setelah proses aksi/form.
+4. **Hindari Tumpukan `<div>` Berlebihan:** Jangan menumpuk `<div>` yang tidak perlu jika tersedia tag semantik yang lebih tepat atau kelas layout (`flex`, `grid`) dapat diterapkan langsung pada kontainer semantiknya.
+5. **Label Form & Tombol Ikon:** Hubungkan setiap `<input>` dan `<textarea>` dengan `<label htmlFor="...">`, serta berikan `aria-label` yang deskriptif pada seluruh tombol khusus ikon (`Edit`, `Hapus`, `✕`, `←`).
+6. **Atribut `alt` & Hierarki Heading:** Berikan teks `alt` yang bermakna (nama menu) pada setiap `<img>`, tambahkan `aria-hidden="true"` pada SVG dekoratif, dan jaga urutan heading (`<h1>` → `<h2>` → `<h3>`) tetap runtut.
