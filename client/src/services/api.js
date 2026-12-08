@@ -1,21 +1,26 @@
 
 import { dummyMenus } from '../data/dummyMenus.js'
 
+// Salinan data awal agar data mock dapat diperbarui.
+let menus = dummyMenus.map((menu) => ({ ...menu }))
+
+// Mengambil menu aktif untuk katalog pelanggan.
 export async function getPublicMenus() {
   return {
     status: 'success',
     message: 'Daftar menu berhasil dimuat.',
-    data: dummyMenus.filter((menu) => menu.is_active === true),
+    data: menus
+      .filter((menu) => menu.is_active === true)
+      .map((menu) => ({ ...menu })),
   }
 }
 
 /**
  * Mock rekomendasi publik.
- * Fase frontend memakai pencocokan kata sederhana; kontrak request tetap prompt
- * agar fungsi ini dapat diganti dengan POST /api/v1/recommendations.
+ * Fase frontend memakai pencocokan kata sederhana.
  */
 export async function getMenuRecommendations(prompt, options = {}) {
-  const activeMenus = dummyMenus.filter(
+  const activeMenus = menus.filter(
     (menu) => menu.is_active === true
   )
 
@@ -25,7 +30,6 @@ export async function getMenuRecommendations(prompt, options = {}) {
 
   const normalizedPrompt = String(prompt ?? '').toLocaleLowerCase('id')
 
-  // Jika mode fallback aktif, ambil maksimal 3 menu favorit.
   if (options.fallback) {
     return {
       status: 'success',
@@ -33,23 +37,21 @@ export async function getMenuRecommendations(prompt, options = {}) {
       data: {
         recommended_menus: favorites.slice(0, 3).map((menu) => ({
           ...menu,
-          ai_reason:
-            'Menu ini termasuk favorit pelanggan Warkop Selerasa.',
+          ai_reason: 'Menu ini termasuk favorit pelanggan Warkop Selerasa.',
         })),
       },
     }
   }
 
-  // Cocokkan kata-kata dari preferensi dengan data menu.
+  const words = normalizedPrompt
+    .split(/[^a-z0-9]+/i)
+    .filter((word) => word.length > 2)
+
   const rankedMenus = activeMenus
     .map((menu) => {
       const searchableText =
         `${menu.name} ${menu.category} ${menu.description}`
           .toLocaleLowerCase('id')
-
-      const words = normalizedPrompt
-        .split(/[^a-z0-9]+/i)
-        .filter((word) => word.length > 2)
 
       const matchedWords = words.filter((word) =>
         searchableText.includes(word)
@@ -58,22 +60,16 @@ export async function getMenuRecommendations(prompt, options = {}) {
       const score =
         matchedWords.length * 2 + (menu.is_favorite ? 1 : 0)
 
-      return {
-        menu,
-        score,
-        matchedWords,
-      }
+      return { menu, score, matchedWords }
     })
     .sort(
       (a, b) =>
         b.score - a.score || b.menu.price - a.menu.price
     )
 
-  // Ambil maksimal 3 menu dengan nilai kecocokan tertinggi.
   const selectedMenus = rankedMenus.slice(0, 3).map(
     ({ menu, matchedWords }) => ({
       ...menu,
-
       ai_reason: matchedWords.length
         ? `Pilihan ini sesuai dengan preferensimu, terutama dari ${matchedWords
             .slice(0, 2)
@@ -90,5 +86,81 @@ export async function getMenuRecommendations(prompt, options = {}) {
     data: {
       recommended_menus: selectedMenus,
     },
+  }
+}
+
+// Mengambil semua menu untuk halaman pengelolaan kasir,
+// termasuk menu yang sudah dinonaktifkan.
+export async function getManageableMenus() {
+  return {
+    status: 'success',
+    message: 'Daftar menu pengelolaan berhasil dimuat.',
+    data: menus.map((menu) => ({ ...menu })),
+  }
+}
+
+// Menambahkan menu baru.
+export async function createMenu(menuData) {
+  const newMenu = {
+    ...menuData,
+    id: `menu-${Date.now()}`,
+    is_active: true,
+    is_available: menuData.is_available ?? true,
+    is_favorite: menuData.is_favorite ?? false,
+  }
+
+  menus = [...menus, newMenu]
+
+  return {
+    status: 'success',
+    message: 'Menu berhasil ditambahkan.',
+    data: { ...newMenu },
+  }
+}
+
+// Mengedit menu berdasarkan ID.
+export async function updateMenu(id, menuData) {
+  const existingMenu = menus.find((menu) => menu.id === id)
+
+  if (!existingMenu) {
+    throw new Error('Menu tidak ditemukan.')
+  }
+
+  const updatedMenu = {
+    ...existingMenu,
+    ...menuData,
+    id: existingMenu.id,
+  }
+
+  menus = menus.map((menu) =>
+    menu.id === id ? updatedMenu : menu
+  )
+
+  return {
+    status: 'success',
+    message: 'Menu berhasil diperbarui.',
+    data: { ...updatedMenu },
+  }
+}
+
+// Soft delete: menu tidak dihapus dari data,
+// tetapi status aktifnya diubah menjadi false.
+export async function deleteMenu(id) {
+  const existingMenu = menus.find((menu) => menu.id === id)
+
+  if (!existingMenu) {
+    throw new Error('Menu tidak ditemukan.')
+  }
+
+  menus = menus.map((menu) =>
+    menu.id === id
+      ? { ...menu, is_active: false }
+      : menu
+  )
+
+  return {
+    status: 'success',
+    message: 'Menu berhasil dinonaktifkan.',
+    data: { ...existingMenu, is_active: false },
   }
 }
