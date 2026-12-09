@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import BaristaQueuePanel from '../components/kasir/BaristaQueuePanel.jsx'
 import KasirCartPanel from '../components/kasir/KasirCartPanel.jsx'
 import KasirMenuGrid from '../components/kasir/KasirMenuGrid.jsx'
@@ -49,7 +50,10 @@ function formatTodayLabel(date) {
 }
 
 function KasirPage() {
-  const [activeView, setActiveView] = useState('pos')
+  const [searchParams] = useSearchParams()
+  const [activeView, setActiveView] = useState(
+    searchParams.get('view') === 'antrean' ? 'antrean' : 'pos'
+  )
   const [selectedCategory, setSelectedCategory] = useState('Semua')
   const [searchQuery, setSearchQuery] = useState('')
   const [cartItems, setCartItems] = useState([])

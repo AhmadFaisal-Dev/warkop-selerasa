@@ -40,12 +40,11 @@ function KasirSidebar({ activeView, onChangeView, waitingCount }) {
 
         {/* Menu Navigasi */}
         <nav aria-label="Menu Utama Kasir" className="flex flex-col gap-2">
-          <button
-            type="button"
-            onClick={() => onChangeView('pos')}
-            aria-current={activeView === 'pos' ? 'page' : undefined}
-            className={`h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left ${
-              activeView === 'pos'
+          <Link
+            to="/kelola-menu"
+            aria-current={activeView === 'menu' ? 'page' : undefined}
+            className={`h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors ${
+              activeView === 'menu'
                 ? 'bg-sidebar-active text-ink-on-dark font-semibold'
                 : 'bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium'
             }`}
@@ -62,49 +61,126 @@ function KasirSidebar({ activeView, onChangeView, waitingCount }) {
               aria-hidden="true"
               className="shrink-0"
             >
-              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-              <line x1="3" y1="6" x2="21" y2="6" />
-              <path d="M16 10a4 4 0 0 1-8 0" />
+              <path d="M3 3h18v18H3z" />
+              <path d="M3 9h18M9 21V9" />
             </svg>
-            <span className="flex-1">Kasir POS</span>
-          </button>
+            <span className="flex-1">Katalog Menu</span>
+          </Link>
 
-          <button
-            type="button"
-            onClick={() => onChangeView('antrean')}
-            aria-current={activeView === 'antrean' ? 'page' : undefined}
-            className={`h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left ${
-              activeView === 'antrean'
-                ? 'bg-sidebar-active text-ink-on-dark font-semibold'
-                : 'bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium'
-            }`}
-          >
-            <svg
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-              className="shrink-0"
-            >
-              <circle cx="12" cy="12" r="10" />
-              <polyline points="12 6 12 12 16 14" />
-            </svg>
-            <span className="flex-1">Antrean Barista</span>
-            <span
-              className={`px-2 py-0.5 rounded-full text-[11px] font-bold tabular-nums ${
-                activeView === 'antrean'
-                  ? 'bg-status-warning-bg text-status-warning-text'
-                  : 'bg-sidebar-active text-ink-on-dark'
+          {onChangeView ? (
+            <button
+              type="button"
+              onClick={() => onChangeView('pos')}
+              aria-current={activeView === 'pos' ? 'page' : undefined}
+              className={`h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left ${
+                activeView === 'pos'
+                  ? 'bg-sidebar-active text-ink-on-dark font-semibold'
+                  : 'bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium'
               }`}
             >
-              {waitingCount}
-            </span>
-          </button>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span className="flex-1">Kasir POS</span>
+            </button>
+          ) : (
+            <Link
+              to="/kasir"
+              className="h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span className="flex-1">Kasir POS</span>
+            </Link>
+          )}
+
+          {onChangeView ? (
+            <button
+              type="button"
+              onClick={() => onChangeView('antrean')}
+              aria-current={activeView === 'antrean' ? 'page' : undefined}
+              className={`h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left ${
+                activeView === 'antrean'
+                  ? 'bg-sidebar-active text-ink-on-dark font-semibold'
+                  : 'bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium'
+              }`}
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span className="flex-1">Antrean Barista</span>
+              <span
+                className={`px-2 py-0.5 rounded-full text-[11px] font-bold tabular-nums ${
+                  activeView === 'antrean'
+                    ? 'bg-status-warning-bg text-status-warning-text'
+                    : 'bg-sidebar-active text-ink-on-dark'
+                }`}
+              >
+                {waitingCount}
+              </span>
+            </button>
+          ) : (
+            <Link
+              to="/kasir?view=antrean"
+              className="h-11 px-3 rounded-[10px] flex items-center gap-3 text-sm transition-colors text-left bg-transparent text-ink-on-dark-muted hover:bg-sidebar-active/50 font-medium"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.75"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span className="flex-1">Antrean Barista</span>
+            </Link>
+          )}
         </nav>
       </div>
 
