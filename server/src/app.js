@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import pool from './config/db.js';
+import authRoutes from './routes/authRoutes.js';
 import errorHandler from './middlewares/errorHandler.js';
 
 const app = express();
@@ -26,6 +27,8 @@ app.get('/api/v1/health', async (req, res, next) => {
     return next(err);
   }
 });
+
+app.use('/api/v1/auth', authRoutes);
 
 app.use((req, res) => {
   return res.status(404).json({
