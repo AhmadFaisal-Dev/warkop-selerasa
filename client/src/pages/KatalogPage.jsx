@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getPublicMenus } from '../services/api.js'
-import { MENU_CATEGORIES } from '../data/dummyMenus.js'
 import { formatRupiah } from '../utils/formatRupiah.js'
+
+const MENU_CATEGORIES = ['Semua', 'Kopi', 'Non-Kopi', 'Snack', 'Makanan']
 
 function CupIcon({ className = 'h-10 w-10' }) {
   return (
@@ -24,20 +25,21 @@ function CupIcon({ className = 'h-10 w-10' }) {
 }
 
 function MenuCard({ menu }) {
-  const [imageFailed, setImageFailed] = useState(!menu.image_url)
+  const [failedImageUrl, setFailedImageUrl] = useState(null)
+  const imageUrl = typeof menu.image_url === 'string' ? menu.image_url.trim() : ''
+  const showImage = imageUrl !== '' && failedImageUrl !== imageUrl
 
   return (
     <article className="flex flex-col overflow-hidden rounded-xl border border-border-default bg-surface-card">
       <div className="relative h-[112px] w-full bg-surface-subtle">
-        {!imageFailed && (
+        {showImage ? (
           <img
-            src={menu.image_url}
+            src={imageUrl}
             alt={menu.name}
             className="h-full w-full object-cover"
-            onError={() => setImageFailed(true)}
+            onError={() => setFailedImageUrl(imageUrl)}
           />
-        )}
-        {imageFailed && (
+        ) : (
           <div className="flex h-full w-full items-center justify-center text-ink-secondary">
             <CupIcon className="h-9 w-9" />
           </div>
@@ -51,7 +53,7 @@ function MenuCard({ menu }) {
       <div className="flex flex-1 flex-col gap-1 px-3 pb-3 pt-2">
         <h3 className="text-sm font-semibold text-brand-primary">{menu.name}</h3>
         <p className="line-clamp-2 text-[11px] text-ink-secondary">
-          {menu.description}
+          {menu.description || ''}
         </p>
         <p className="mt-auto pt-1 text-[13px] font-bold tabular-nums text-brand-primary">
           {formatRupiah(menu.price)}
@@ -82,7 +84,7 @@ function KatalogPage() {
   const [menus, setMenus] = useState([])
   const [selectedCategory, setSelectedCategory] = useState('Semua')
   const [searchQuery, setSearchQuery] = useState('')
-  const [loading, setLoading] = useState(true)
+  const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState('')
   const [retryCount, setRetryCount] = useState(0)
 
@@ -90,25 +92,38 @@ function KatalogPage() {
     let isCurrentRequest = true
 
     async function loadMenus() {
-      setLoading(true)
+      setIsLoading(true)
       setError('')
 
       try {
         const response = await getPublicMenus()
-        if (response.status !== 'success' || !Array.isArray(response.data)) {
-          throw new Error(response.message || 'Daftar menu tidak dapat dimuat.')
+        const fetchedMenus = Array.isArray(response?.data?.menus)
+          ? response.data.menus
+          : Array.isArray(response?.data)
+            ? response.data
+            : null
+
+        if (response?.status !== 'success' || !Array.isArray(fetchedMenus)) {
+          throw new Error(
+            response?.message || 'Daftar menu tidak dapat dimuat dari server.'
+          )
         }
-        if (isCurrentRequest) setMenus(response.data)
+
+        if (isCurrentRequest) {
+          setMenus(fetchedMenus)
+        }
       } catch (loadError) {
         if (isCurrentRequest) {
           setError(
             loadError instanceof Error
               ? loadError.message
-              : 'Daftar menu tidak dapat dimuat. Silakan coba lagi.'
+              : 'Daftar menu tidak dapat dimuat. Pastikan server backend sudah menyala lalu coba lagi.'
           )
         }
       } finally {
-        if (isCurrentRequest) setLoading(false)
+        if (isCurrentRequest) {
+          setIsLoading(false)
+        }
       }
     }
 
@@ -124,10 +139,14 @@ function KatalogPage() {
     return menus.filter((menu) => {
       const matchesCategory =
         selectedCategory === 'Semua' || menu.category === selectedCategory
+
+      const nameText = String(menu.name ?? '').toLocaleLowerCase('id')
+      const descriptionText = String(menu.description ?? '').toLocaleLowerCase('id')
+
       const matchesSearch =
         normalizedQuery === '' ||
-        menu.name.toLocaleLowerCase('id').includes(normalizedQuery) ||
-        menu.description.toLocaleLowerCase('id').includes(normalizedQuery)
+        nameText.includes(normalizedQuery) ||
+        descriptionText.includes(normalizedQuery)
 
       return matchesCategory && matchesSearch
     })
@@ -243,14 +262,14 @@ function KatalogPage() {
             <h2 id="menu-heading" className="text-lg font-bold text-ink-primary">
               Pilihan Menu
             </h2>
-            {!loading && !error && (
+            {!isLoading && !error && (
               <span className="text-xs text-ink-muted">
                 {filteredMenus.length} menu
               </span>
             )}
           </div>
 
-          {loading && (
+          {isLoading && (
             <div
               aria-label="Memuat daftar menu"
               className="grid grid-cols-2 gap-3"
@@ -261,7 +280,7 @@ function KatalogPage() {
             </div>
           )}
 
-          {!loading && error && (
+          {!isLoading && error && (
             <div
               role="alert"
               className="rounded-xl border border-status-danger-text/30 bg-status-danger-bg px-4 py-3 text-[13px] text-status-danger-text"
@@ -277,7 +296,7 @@ function KatalogPage() {
             </div>
           )}
 
-          {!loading && !error && filteredMenus.length > 0 && (
+          {!isLoading && !error && filteredMenus.length > 0 && (
             <div className="grid grid-cols-2 gap-3">
               {filteredMenus.map((menu) => (
                 <MenuCard key={menu.id} menu={menu} />
@@ -285,7 +304,7 @@ function KatalogPage() {
             </div>
           )}
 
-          {!loading && !error && filteredMenus.length === 0 && (
+          {!isLoading && !error && filteredMenus.length === 0 && (
             <div className="rounded-2xl border border-border-default bg-surface-card p-8 text-center">
               <div className="mb-3 flex justify-center text-ink-secondary">
                 <CupIcon className="h-10 w-10" />

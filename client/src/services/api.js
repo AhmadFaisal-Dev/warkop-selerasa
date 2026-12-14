@@ -1,33 +1,111 @@
-
 import { dummyMenus } from '../data/dummyMenus.js'
+import { getStaffSession } from '../utils/auth.js'
 
-// Salinan data awal agar data mock dapat diperbarui.
-let menus = dummyMenus.map((menu) => ({ ...menu }))
+const RAW_API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1'
 
-// Mengambil menu aktif untuk katalog pelanggan.
-export async function getPublicMenus() {
-  return {
-    status: 'success',
-    message: 'Daftar menu berhasil dimuat.',
-    data: menus
-      .filter((menu) => menu.is_active === true)
-      .map((menu) => ({ ...menu })),
+export const API_BASE_URL = RAW_API_BASE_URL.replace(/\/+$/, '')
+
+/**
+ * Mengambil token JWT staf jika sesi login tersedia di localStorage.
+ */
+function getStaffToken() {
+  const session = getStaffSession()
+  if (session && typeof session.token === 'string' && session.token.trim() !== '') {
+    return session.token.trim()
   }
+  return null
 }
+
+/**
+ * Helper jembatan HTTP terpusat berbasis native fetch.
+ * - Menambahkan header Content-Type: application/json secara otomatis.
+ * - Menyisipkan Authorization: Bearer <token> bila token staf tersedia.
+ * - Mem-parsing respons JSON dan melempar Error berbahasa Indonesia yang jelas.
+ */
+export async function apiRequest(endpoint, options = {}) {
+  const normalizedEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`
+  const url = `${API_BASE_URL}${normalizedEndpoint}`
+  const token = getStaffToken()
+
+  const headers = {
+    'Content-Type': 'application/json',
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    ...(options.headers || {}),
+  }
+
+  let response
+  try {
+    response = await fetch(url, {
+      ...options,
+      headers,
+    })
+  } catch (networkError) {
+    if (networkError?.name === 'AbortError') {
+      throw networkError
+    }
+    throw new Error(
+      'Tidak dapat terhubung ke server Warkop Selerasa. Pastikan server backend sudah menyala lalu coba lagi.',
+      { cause: networkError }
+    )
+  }
+
+  let payload = null
+  const contentType = response.headers.get('content-type') || ''
+
+  if (contentType.includes('application/json')) {
+    try {
+      payload = await response.json()
+    } catch (parseError) {
+      throw new Error(
+        'Respons dari server tidak valid (gagal membaca format JSON).',
+        { cause: parseError }
+      )
+    }
+  } else {
+    const rawText = await response.text()
+    if (rawText) {
+      try {
+        payload = JSON.parse(rawText)
+      } catch {
+        payload = null
+      }
+    }
+  }
+
+  if (!response.ok || payload?.status === 'fail' || payload?.status === 'error') {
+    const errorMessage =
+      typeof payload?.message === 'string' && payload.message.trim() !== ''
+        ? payload.message
+        : `Permintaan gagal diproses oleh server (Kode HTTP ${response.status}).`
+
+    const apiError = new Error(errorMessage)
+    apiError.statusCode = response.status
+    throw apiError
+  }
+
+  return payload
+}
+
+/**
+ * Mengambil daftar menu publik aktif dari backend (GET /api/v1/menus).
+ */
+export async function getPublicMenus() {
+  return apiRequest('/menus', { method: 'GET' })
+}
+
+// ============================================================================
+// Mock sementara untuk halaman yang belum masuk tahap integrasi (Tahap 2+)
+// ============================================================================
+let menus = dummyMenus.map((menu) => ({ ...menu }))
 
 /**
  * Mock rekomendasi publik.
  * Fase frontend memakai pencocokan kata sederhana.
  */
 export async function getMenuRecommendations(prompt, options = {}) {
-  const activeMenus = menus.filter(
-    (menu) => menu.is_active === true
-  )
-
-  const favorites = activeMenus.filter(
-    (menu) => menu.is_favorite === true
-  )
-
+  const activeMenus = menus.filter((menu) => menu.is_active === true)
+  const favorites = activeMenus.filter((menu) => menu.is_favorite === true)
   const normalizedPrompt = String(prompt ?? '').toLocaleLowerCase('id')
 
   if (options.fallback) {
@@ -50,35 +128,25 @@ export async function getMenuRecommendations(prompt, options = {}) {
   const rankedMenus = activeMenus
     .map((menu) => {
       const searchableText =
-        `${menu.name} ${menu.category} ${menu.description}`
-          .toLocaleLowerCase('id')
+        `${menu.name} ${menu.category} ${menu.description}`.toLocaleLowerCase('id')
 
-      const matchedWords = words.filter((word) =>
-        searchableText.includes(word)
-      )
-
-      const score =
-        matchedWords.length * 2 + (menu.is_favorite ? 1 : 0)
+      const matchedWords = words.filter((word) => searchableText.includes(word))
+      const score = matchedWords.length * 2 + (menu.is_favorite ? 1 : 0)
 
       return { menu, score, matchedWords }
     })
-    .sort(
-      (a, b) =>
-        b.score - a.score || b.menu.price - a.menu.price
-    )
+    .sort((a, b) => b.score - a.score || b.menu.price - a.menu.price)
 
-  const selectedMenus = rankedMenus.slice(0, 3).map(
-    ({ menu, matchedWords }) => ({
-      ...menu,
-      ai_reason: matchedWords.length
-        ? `Pilihan ini sesuai dengan preferensimu, terutama dari ${matchedWords
-            .slice(0, 2)
-            .join(' dan ')}.`
-        : menu.is_favorite
-          ? 'Menu favorit pelanggan yang cocok untuk jadi pilihan aman.'
-          : `Pilihan ${menu.category.toLocaleLowerCase('id')} dengan rasa khas Warkop Selerasa.`,
-    })
-  )
+  const selectedMenus = rankedMenus.slice(0, 3).map(({ menu, matchedWords }) => ({
+    ...menu,
+    ai_reason: matchedWords.length
+      ? `Pilihan ini sesuai dengan preferensimu, terutama dari ${matchedWords
+          .slice(0, 2)
+          .join(' dan ')}.`
+      : menu.is_favorite
+        ? 'Menu favorit pelanggan yang cocok untuk jadi pilihan aman.'
+        : `Pilihan ${menu.category.toLocaleLowerCase('id')} dengan rasa khas Warkop Selerasa.`,
+  }))
 
   return {
     status: 'success',
@@ -89,8 +157,6 @@ export async function getMenuRecommendations(prompt, options = {}) {
   }
 }
 
-// Mengambil semua menu untuk halaman pengelolaan kasir,
-// termasuk menu yang sudah dinonaktifkan.
 export async function getManageableMenus() {
   return {
     status: 'success',
@@ -99,7 +165,6 @@ export async function getManageableMenus() {
   }
 }
 
-// Menambahkan menu baru.
 export async function createMenu(menuData) {
   const newMenu = {
     ...menuData,
@@ -118,7 +183,6 @@ export async function createMenu(menuData) {
   }
 }
 
-// Mengedit menu berdasarkan ID.
 export async function updateMenu(id, menuData) {
   const existingMenu = menus.find((menu) => menu.id === id)
 
@@ -132,9 +196,7 @@ export async function updateMenu(id, menuData) {
     id: existingMenu.id,
   }
 
-  menus = menus.map((menu) =>
-    menu.id === id ? updatedMenu : menu
-  )
+  menus = menus.map((menu) => (menu.id === id ? updatedMenu : menu))
 
   return {
     status: 'success',
@@ -143,8 +205,6 @@ export async function updateMenu(id, menuData) {
   }
 }
 
-// Soft delete: menu tidak dihapus dari data,
-// tetapi status aktifnya diubah menjadi false.
 export async function deleteMenu(id) {
   const existingMenu = menus.find((menu) => menu.id === id)
 
@@ -153,9 +213,7 @@ export async function deleteMenu(id) {
   }
 
   menus = menus.map((menu) =>
-    menu.id === id
-      ? { ...menu, is_active: false }
-      : menu
+    menu.id === id ? { ...menu, is_active: false } : menu
   )
 
   return {
