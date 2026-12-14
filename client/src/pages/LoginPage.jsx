@@ -1,30 +1,29 @@
 import { useState } from 'react'
-import { Link, Navigate, useNavigate } from 'react-router-dom'
+import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { loginStaff } from '../services/api.js'
 import { isAuthenticated, setStaffSession } from '../utils/auth.js'
 
-const VALID_IDENTIFIERS = {
-  kasir: {
-    name: 'Staf Kasir',
-    username: 'kasir',
-    role: 'kasir',
-  },
-  'kasir@warkopselerasa.id': {
-    name: 'Staf Kasir',
-    username: 'kasir@warkopselerasa.id',
-    role: 'kasir',
-  },
-  admin: {
-    name: 'Admin Warkop',
-    username: 'admin',
-    role: 'admin',
-  },
+function resolvePostLoginPath(locationState) {
+  const from = locationState?.from
+  if (
+    from &&
+    typeof from.pathname === 'string' &&
+    from.pathname.startsWith('/') &&
+    !from.pathname.startsWith('//') &&
+    from.pathname !== '/login'
+  ) {
+    return `${from.pathname}${from.search || ''}`
+  }
+  return '/kasir'
 }
 
 function LoginPage() {
   const navigate = useNavigate()
+  const location = useLocation()
   const [identifier, setIdentifier] = useState('')
   const [password, setPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
   const [errorMessage, setErrorMessage] = useState('')
 
   if (isAuthenticated()) {
@@ -41,13 +40,15 @@ function LoginPage() {
     if (errorMessage) setErrorMessage('')
   }
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault()
 
-    const trimmedIdentifier = identifier.trim()
-    const trimmedPassword = password.trim()
+    if (isSubmitting) return
 
-    if (!trimmedIdentifier && !trimmedPassword) {
+    const trimmedIdentifier = identifier.trim()
+    const hasPassword = password.trim() !== ''
+
+    if (!trimmedIdentifier && !hasPassword) {
       setErrorMessage('Username atau email dan kata sandi wajib diisi.')
       return
     }
@@ -57,27 +58,40 @@ function LoginPage() {
       return
     }
 
-    if (!trimmedPassword) {
+    if (!hasPassword) {
       setErrorMessage('Kata sandi wajib diisi.')
       return
     }
 
-    const matchedAccount = VALID_IDENTIFIERS[trimmedIdentifier.toLowerCase()]
-    if (!matchedAccount || password !== 'kasir123') {
+    setIsSubmitting(true)
+    setErrorMessage('')
+
+    try {
+      const response = await loginStaff({
+        identifier: trimmedIdentifier,
+        password,
+      })
+
+      const token = response?.data?.token
+      const user = response?.data?.user
+
+      if (response?.status !== 'success' || !token || !user) {
+        throw new Error(
+          response?.message || 'Sesi login tidak valid dari server.'
+        )
+      }
+
+      setStaffSession({ token, user })
+      navigate(resolvePostLoginPath(location.state), { replace: true })
+    } catch (submitError) {
       setErrorMessage(
-        'Akun atau kata sandi tidak cocok. Gunakan akun demo: kasir / kasir123.'
+        submitError instanceof Error
+          ? submitError.message
+          : 'Gagal masuk ke sistem kasir. Silakan coba lagi.'
       )
-      return
+    } finally {
+      setIsSubmitting(false)
     }
-
-    setStaffSession({
-      name: matchedAccount.name,
-      username: matchedAccount.username,
-      role: matchedAccount.role,
-      loggedInAt: new Date().toISOString(),
-    })
-
-    navigate('/kasir', { replace: true })
   }
 
   return (
@@ -150,11 +164,12 @@ function LoginPage() {
               id="login-identifier"
               type="text"
               autoComplete="username"
+              disabled={isSubmitting}
               value={identifier}
               onChange={handleIdentifierChange}
               placeholder="kasir@warkopselerasa.id"
               aria-invalid={Boolean(errorMessage)}
-              className={`h-11 rounded-xl bg-surface-base border px-3.5 text-sm text-ink-primary placeholder:text-ink-muted focus:outline-none ${
+              className={`h-11 rounded-xl bg-surface-base border px-3.5 text-sm text-ink-primary placeholder:text-ink-muted focus:outline-none disabled:opacity-75 ${
                 errorMessage
                   ? 'border-status-danger-text focus:border-status-danger-text'
                   : 'border-border-default focus:border-brand-primary'
@@ -174,11 +189,12 @@ function LoginPage() {
                 id="login-password"
                 type={showPassword ? 'text' : 'password'}
                 autoComplete="current-password"
+                disabled={isSubmitting}
                 value={password}
                 onChange={handlePasswordChange}
                 placeholder="Masukkan kata sandi"
                 aria-invalid={Boolean(errorMessage)}
-                className={`w-full h-11 rounded-xl bg-surface-base border pl-3.5 pr-11 text-sm text-ink-primary placeholder:text-ink-muted focus:outline-none ${
+                className={`w-full h-11 rounded-xl bg-surface-base border pl-3.5 pr-11 text-sm text-ink-primary placeholder:text-ink-muted focus:outline-none disabled:opacity-75 ${
                   errorMessage
                     ? 'border-status-danger-text focus:border-status-danger-text'
                     : 'border-border-default focus:border-brand-primary'
@@ -186,6 +202,7 @@ function LoginPage() {
               />
               <button
                 type="button"
+                disabled={isSubmitting}
                 onClick={() => setShowPassword((prev) => !prev)}
                 aria-label={
                   showPassword
@@ -193,7 +210,7 @@ function LoginPage() {
                     : 'Tampilkan kata sandi'
                 }
                 aria-pressed={showPassword}
-                className="w-9 h-9 rounded-lg text-ink-secondary hover:text-ink-primary hover:bg-surface-subtle flex items-center justify-center absolute right-1 top-1/2 -translate-y-1/2 transition-colors"
+                className="w-9 h-9 rounded-lg text-ink-secondary hover:text-ink-primary hover:bg-surface-subtle flex items-center justify-center absolute right-1 top-1/2 -translate-y-1/2 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {showPassword ? (
                   <svg
@@ -234,9 +251,10 @@ function LoginPage() {
 
           <button
             type="submit"
-            className="mt-1 w-full h-11 rounded-xl bg-brand-primary hover:bg-brand-hover text-ink-on-dark text-sm font-semibold transition-colors"
+            disabled={isSubmitting}
+            className="mt-1 w-full h-11 rounded-xl bg-brand-primary hover:bg-brand-hover text-ink-on-dark text-sm font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
-            Masuk ke POS →
+            {isSubmitting ? 'Memproses...' : 'Masuk ke POS →'}
           </button>
         </form>
 

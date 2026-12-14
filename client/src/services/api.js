@@ -1,21 +1,10 @@
 import { dummyMenus } from '../data/dummyMenus.js'
-import { getStaffSession } from '../utils/auth.js'
+import { getStaffToken } from '../utils/auth.js'
 
 const RAW_API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1'
 
 export const API_BASE_URL = RAW_API_BASE_URL.replace(/\/+$/, '')
-
-/**
- * Mengambil token JWT staf jika sesi login tersedia di localStorage.
- */
-function getStaffToken() {
-  const session = getStaffSession()
-  if (session && typeof session.token === 'string' && session.token.trim() !== '') {
-    return session.token.trim()
-  }
-  return null
-}
 
 /**
  * Helper jembatan HTTP terpusat berbasis native fetch.
@@ -94,8 +83,18 @@ export async function getPublicMenus() {
   return apiRequest('/menus', { method: 'GET' })
 }
 
+/**
+ * Melakukan autentikasi staf ke backend (POST /api/v1/auth/login).
+ */
+export async function loginStaff({ identifier, password }) {
+  return apiRequest('/auth/login', {
+    method: 'POST',
+    body: JSON.stringify({ identifier, password }),
+  })
+}
+
 // ============================================================================
-// Mock sementara untuk halaman yang belum masuk tahap integrasi (Tahap 2+)
+// Mock sementara untuk halaman yang belum masuk tahap integrasi (Tahap 3+)
 // ============================================================================
 let menus = dummyMenus.map((menu) => ({ ...menu }))
 
