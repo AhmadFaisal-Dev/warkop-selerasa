@@ -16,11 +16,54 @@ export function getStaffSession() {
 }
 
 /**
- * Menyimpan objek sesi staf ke localStorage.
+ * Mengambil token JWT staf dari sesi aktif di localStorage.
  */
-export function setStaffSession(session) {
+export function getStaffToken() {
+  const session = getStaffSession()
+  if (session && typeof session.token === 'string' && session.token.trim() !== '') {
+    return session.token.trim()
+  }
+  return null
+}
+
+/**
+ * Mengambil objek profil user staf dari sesi aktif di localStorage.
+ */
+export function getStaffUser() {
+  const session = getStaffSession()
+  if (session && session.user && typeof session.user === 'object') {
+    return session.user
+  }
+  return null
+}
+
+/**
+ * Menyimpan objek sesi staf asli dari backend ({ token, user }) ke localStorage.
+ */
+export function setStaffSession({ token, user } = {}) {
+  if (
+    typeof token !== 'string' ||
+    token.trim() === '' ||
+    !user ||
+    typeof user !== 'object'
+  ) {
+    return
+  }
+
+  const sessionPayload = {
+    token: token.trim(),
+    user: {
+      id: user.id,
+      name: user.name,
+      username: user.username,
+      email: user.email,
+      role: user.role,
+    },
+    loggedInAt: new Date().toISOString(),
+  }
+
   try {
-    window.localStorage.setItem(STAFF_SESSION_KEY, JSON.stringify(session))
+    window.localStorage.setItem(STAFF_SESSION_KEY, JSON.stringify(sessionPayload))
   } catch {
     // Abaikan jika penyimpanan browser dibatasi (mis. mode privat ketat)
   }
@@ -38,9 +81,10 @@ export function clearStaffSession() {
 }
 
 /**
- * Memeriksa apakah staf sedang memiliki sesi aktif.
+ * Memeriksa apakah staf sedang memiliki sesi JWT aktif yang valid.
  */
 export function isAuthenticated() {
-  const session = getStaffSession()
-  return Boolean(session && session.username)
+  const token = getStaffToken()
+  const user = getStaffUser()
+  return Boolean(token && user && (user.id || user.username))
 }
