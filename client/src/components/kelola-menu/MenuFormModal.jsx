@@ -1,41 +1,56 @@
-
 import { useEffect, useState } from 'react'
 
-const initialForm = {
-  name: '',
-  category: 'Kopi',
-  price: '',
-  description: '',
-  image_url: '',
-  is_available: true,
+const CATEGORIES = ['Kopi', 'Non-Kopi', 'Snack', 'Makanan']
+
+function buildInitialForm(menu) {
+  if (!menu) {
+    return {
+      name: '',
+      category: 'Kopi',
+      price: '',
+      description: '',
+      image_url: '',
+      is_available: true,
+      is_favorite: false,
+    }
+  }
+
+  return {
+    name: menu.name ?? '',
+    category: CATEGORIES.includes(menu.category) ? menu.category : 'Kopi',
+    price:
+      menu.price !== undefined && menu.price !== null ? String(menu.price) : '',
+    description: menu.description ?? '',
+    image_url: menu.image_url ?? '',
+    is_available: menu.is_available ?? true,
+    is_favorite: Boolean(menu.is_favorite),
+  }
 }
 
-const categories = ['Kopi', 'Non-Kopi', 'Snack', 'Makanan']
-
-function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
-  const [form, setForm] = useState(initialForm)
+function MenuFormModal({
+  isOpen,
+  menu,
+  isSubmitting = false,
+  onClose,
+  onSubmit,
+}) {
+  const [form, setForm] = useState(() => buildInitialForm(menu))
   const [error, setError] = useState('')
 
   const isEdit = Boolean(menu)
 
   useEffect(() => {
-    if (!isOpen) return
+    if (!isOpen) return undefined
 
-    setForm(
-      menu
-        ? {
-            name: menu.name,
-            category: menu.category,
-            price: String(menu.price),
-            description: menu.description,
-            image_url: menu.image_url || '',
-            is_available: menu.is_available ?? true,
-          }
-        : initialForm
-    )
+    function handleKeyDown(event) {
+      if (event.key === 'Escape' && !isSubmitting) {
+        onClose()
+      }
+    }
 
-    setError('')
-  }, [isOpen, menu])
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [isOpen, isSubmitting, onClose])
 
   if (!isOpen) return null
 
@@ -46,32 +61,57 @@ function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
       ...current,
       [name]: value,
     }))
+    if (error) setError('')
   }
 
   async function handleSubmit(event) {
     event.preventDefault()
 
-    if (!form.name.trim() || !form.price || !form.description.trim()) {
-      setError('Nama, harga, dan deskripsi wajib diisi.')
+    if (isSubmitting) return
+
+    const trimmedName = form.name.trim()
+    const rawPrice = String(form.price).trim()
+
+    if (!trimmedName) {
+      setError('Nama menu wajib diisi.')
       return
     }
 
-    const price = Number(form.price)
-
-    if (!Number.isInteger(price) || price <= 0) {
-      setError('Harga harus berupa angka bulat lebih dari 0.')
+    if (trimmedName.length < 2) {
+      setError('Nama menu minimal 2 karakter.')
       return
     }
+
+    if (rawPrice === '') {
+      setError('Harga menu wajib diisi.')
+      return
+    }
+
+    const price = Number(rawPrice)
+
+    if (!Number.isInteger(price) || price < 0) {
+      setError('Harga menu harus berupa angka bulat dan tidak boleh negatif.')
+      return
+    }
+
+    setError('')
 
     try {
       await onSubmit({
-        ...form,
-        name: form.name.trim(),
+        name: trimmedName,
+        category: form.category,
         price,
         description: form.description.trim(),
+        image_url: form.image_url.trim(),
+        is_available: Boolean(form.is_available),
+        is_favorite: Boolean(form.is_favorite),
       })
     } catch (err) {
-      setError(err.message || 'Terjadi kesalahan. Silakan coba lagi.')
+      setError(
+        err instanceof Error && err.message
+          ? err.message
+          : 'Terjadi kesalahan saat menyimpan menu. Silakan coba lagi.'
+      )
     }
   }
 
@@ -79,70 +119,77 @@ function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-4"
       onMouseDown={(event) => {
-        if (event.target === event.currentTarget) onClose()
+        if (event.target === event.currentTarget && !isSubmitting) {
+          onClose()
+        }
       }}
     >
       <section
         role="dialog"
         aria-modal="true"
         aria-labelledby="menu-form-title"
-        className="max-h-[90vh] w-full max-w-[500px] overflow-y-auto rounded-[20px] bg-white p-6"
+        className="max-h-[90vh] w-full max-w-[500px] overflow-y-auto rounded-[20px] border border-border-default bg-surface-card p-6"
       >
         <div className="mb-6 flex items-center justify-between">
           <h2
             id="menu-form-title"
-            className="text-xl font-semibold text-[#1F1610]"
+            className="text-xl font-semibold text-ink-primary"
           >
             {isEdit ? 'Edit Menu' : 'Tambah Menu Baru'}
           </h2>
 
           <button
             type="button"
+            disabled={isSubmitting}
             onClick={onClose}
             aria-label="Tutup modal"
-            className="text-2xl text-[#7A6C62]"
+            className="flex h-9 w-9 items-center justify-center rounded-[10px] border border-border-default bg-surface-base text-xl text-ink-secondary transition-colors hover:bg-surface-subtle disabled:cursor-not-allowed disabled:opacity-50"
           >
             &times;
           </button>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <form onSubmit={handleSubmit} noValidate className="space-y-4">
           <div>
             <label
               htmlFor="menu-name"
-              className="mb-2 block text-sm font-medium text-[#1F1610]"
+              className="mb-2 block text-sm font-medium text-ink-primary"
             >
               Nama Menu
             </label>
             <input
               id="menu-name"
               name="name"
+              type="text"
+              disabled={isSubmitting}
               value={form.name}
               onChange={handleChange}
               placeholder="Contoh: Es Kopi Susu"
-              className="w-full rounded-xl border border-[#E5DDD3] px-4 py-3 outline-none focus:border-[#4A3222]"
+              className="w-full rounded-xl border border-border-default bg-surface-base px-4 py-3 text-sm text-ink-primary placeholder:text-ink-muted outline-none focus:border-brand-primary disabled:opacity-75"
             />
           </div>
 
           <div>
-            <label className="mb-2 block text-sm font-medium text-[#1F1610]">
+            <span className="mb-2 block text-sm font-medium text-ink-primary">
               Kategori
-            </label>
+            </span>
             <div className="flex flex-wrap gap-2">
-              {categories.map((category) => (
+              {CATEGORIES.map((category) => (
                 <button
                   key={category}
                   type="button"
+                  disabled={isSubmitting}
+                  aria-pressed={form.category === category}
                   onClick={() =>
                     setForm((current) => ({
                       ...current,
                       category,
                     }))
                   }
-                  className={`rounded-full border px-4 py-2 text-sm ${
+                  className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50 ${
                     form.category === category
-                      ? 'border-[#4A3222] bg-[#4A3222] text-white'
-                      : 'border-[#E5DDD3] text-[#5E5046]'
+                      ? 'border-brand-primary bg-brand-primary text-ink-on-dark'
+                      : 'border-border-default bg-surface-card text-ink-secondary hover:bg-surface-base'
                   }`}
                 >
                   {category}
@@ -154,7 +201,7 @@ function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
           <div>
             <label
               htmlFor="menu-price"
-              className="mb-2 block text-sm font-medium text-[#1F1610]"
+              className="mb-2 block text-sm font-medium text-ink-primary"
             >
               Harga Jual (Rp)
             </label>
@@ -162,19 +209,20 @@ function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
               id="menu-price"
               name="price"
               type="number"
-              min="1"
+              min="0"
               step="1"
+              disabled={isSubmitting}
               value={form.price}
               onChange={handleChange}
               placeholder="18000"
-              className="w-full rounded-xl border border-[#E5DDD3] px-4 py-3 outline-none focus:border-[#4A3222]"
+              className="w-full rounded-xl border border-border-default bg-surface-base px-4 py-3 text-sm tabular-nums text-ink-primary placeholder:text-ink-muted outline-none focus:border-brand-primary disabled:opacity-75"
             />
           </div>
 
           <div>
             <label
               htmlFor="menu-description"
-              className="mb-2 block text-sm font-medium text-[#1F1610]"
+              className="mb-2 block text-sm font-medium text-ink-primary"
             >
               Deskripsi Singkat
             </label>
@@ -182,65 +230,96 @@ function MenuFormModal({ isOpen, menu, onClose, onSubmit }) {
               id="menu-description"
               name="description"
               rows="3"
+              disabled={isSubmitting}
               value={form.description}
               onChange={handleChange}
               placeholder="Ceritakan menu ini..."
-              className="w-full resize-y rounded-xl border border-[#E5DDD3] px-4 py-3 outline-none focus:border-[#4A3222]"
+              className="w-full resize-y rounded-xl border border-border-default bg-surface-base px-4 py-3 text-sm text-ink-primary placeholder:text-ink-muted outline-none focus:border-brand-primary disabled:opacity-75"
             />
           </div>
 
           <div>
             <label
               htmlFor="menu-image"
-              className="mb-2 block text-sm font-medium text-[#1F1610]"
+              className="mb-2 block text-sm font-medium text-ink-primary"
             >
               URL Foto Menu
             </label>
             <input
               id="menu-image"
               name="image_url"
-              type="url"
+              type="text"
+              disabled={isSubmitting}
               value={form.image_url}
               onChange={handleChange}
-              placeholder="https://contoh.com/foto-menu.jpg"
-              className="w-full rounded-xl border border-[#E5DDD3] px-4 py-3 outline-none focus:border-[#4A3222]"
+              placeholder="Contoh: /images/kopi-susu.jpg atau https://..."
+              className="w-full rounded-xl border border-border-default bg-surface-base px-4 py-3 text-sm text-ink-primary placeholder:text-ink-muted outline-none focus:border-brand-primary disabled:opacity-75"
             />
           </div>
 
-          <label className="flex items-center gap-2 text-sm text-[#5E5046]">
-            <input
-              type="checkbox"
-              checked={form.is_available}
-              onChange={(event) =>
-                setForm((current) => ({
-                  ...current,
-                  is_available: event.target.checked,
-                }))
-              }
-            />
-            Menu tersedia untuk dipesan
-          </label>
+          <div className="space-y-2.5 pt-1">
+            <label className="flex items-center gap-2.5 text-sm text-ink-secondary">
+              <input
+                type="checkbox"
+                disabled={isSubmitting}
+                checked={form.is_available}
+                onChange={(event) =>
+                  setForm((current) => ({
+                    ...current,
+                    is_available: event.target.checked,
+                  }))
+                }
+                className="h-4 w-4 accent-brand-primary"
+              />
+              <span>Menu tersedia untuk dipesan</span>
+            </label>
+
+            <label className="flex items-center gap-2.5 text-sm text-ink-secondary">
+              <input
+                type="checkbox"
+                disabled={isSubmitting}
+                checked={form.is_favorite}
+                onChange={(event) =>
+                  setForm((current) => ({
+                    ...current,
+                    is_favorite: event.target.checked,
+                  }))
+                }
+                className="h-4 w-4 accent-brand-primary"
+              />
+              <span>Tandai sebagai Menu Favorit</span>
+            </label>
+          </div>
 
           {error && (
-            <p role="alert" className="text-sm text-[#B42318]">
+            <p
+              role="alert"
+              className="rounded-xl border border-status-danger-text/30 bg-status-danger-bg px-3.5 py-2.5 text-xs font-medium text-status-danger-text"
+            >
               {error}
             </p>
           )}
 
-          <div className="flex justify-end gap-3 border-t border-[#E5DDD3] pt-4">
+          <div className="flex justify-end gap-3 border-t border-border-default pt-4">
             <button
               type="button"
+              disabled={isSubmitting}
               onClick={onClose}
-              className="rounded-xl border border-[#E5DDD3] px-5 py-3 text-sm font-medium text-[#5E5046]"
+              className="rounded-xl border border-border-default bg-surface-card px-5 py-3 text-sm font-medium text-ink-secondary transition-colors hover:bg-surface-base disabled:cursor-not-allowed disabled:opacity-50"
             >
               Batal
             </button>
 
             <button
               type="submit"
-              className="rounded-xl bg-[#4A3222] px-5 py-3 text-sm font-medium text-white hover:bg-[#362317]"
+              disabled={isSubmitting}
+              className="rounded-xl bg-brand-primary px-5 py-3 text-sm font-semibold text-ink-on-dark transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-50"
             >
-              {isEdit ? 'Simpan Perubahan' : 'Simpan Menu'}
+              {isSubmitting
+                ? 'Menyimpan...'
+                : isEdit
+                  ? 'Simpan Perubahan'
+                  : 'Simpan Menu'}
             </button>
           </div>
         </form>
