@@ -1,5 +1,5 @@
 import { dummyMenus } from '../data/dummyMenus.js'
-import { getStaffToken } from '../utils/auth.js'
+import { clearStaffSession, getStaffToken } from '../utils/auth.js'
 
 const RAW_API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1'
@@ -10,7 +10,8 @@ export const API_BASE_URL = RAW_API_BASE_URL.replace(/\/+$/, '')
  * Helper jembatan HTTP terpusat berbasis native fetch.
  * - Menambahkan header Content-Type: application/json secara otomatis.
  * - Menyisipkan Authorization: Bearer <token> bila token staf tersedia.
- * - Mem-parsing respons JSON dan melempar Error berbahasa Indonesia yang jelas.
+ * - Membersihkan sesi staf otomatis jika menerima 401 Unauthorized (di luar /auth/login).
+ * - Mem-parsing respons JSON dan melempar Error berbahasa Indonesia dengan properti error.status.
  */
 export async function apiRequest(endpoint, options = {}) {
   const normalizedEndpoint = endpoint.startsWith('/') ? endpoint : `/${endpoint}`
@@ -63,12 +64,17 @@ export async function apiRequest(endpoint, options = {}) {
   }
 
   if (!response.ok || payload?.status === 'fail' || payload?.status === 'error') {
+    if (response.status === 401 && normalizedEndpoint !== '/auth/login') {
+      clearStaffSession()
+    }
+
     const errorMessage =
       typeof payload?.message === 'string' && payload.message.trim() !== ''
         ? payload.message
         : `Permintaan gagal diproses oleh server (Kode HTTP ${response.status}).`
 
     const apiError = new Error(errorMessage)
+    apiError.status = response.status
     apiError.statusCode = response.status
     throw apiError
   }
@@ -93,17 +99,54 @@ export async function loginStaff({ identifier, password }) {
   })
 }
 
+/**
+ * Mengambil seluruh daftar menu aktif untuk halaman pengelolaan staf (GET /api/v1/menus),
+ * termasuk menu yang berstatus tidak tersedia (is_available = false).
+ */
+export async function getManageableMenus() {
+  return apiRequest('/menus', { method: 'GET' })
+}
+
+/**
+ * Menambahkan menu baru ke PostgreSQL (POST /api/v1/menus — butuh JWT staf).
+ */
+export async function createMenu(menuData) {
+  return apiRequest('/menus', {
+    method: 'POST',
+    body: JSON.stringify(menuData),
+  })
+}
+
+/**
+ * Memperbarui data atau status ketersediaan menu (PUT /api/v1/menus/:id — butuh JWT staf).
+ */
+export async function updateMenu(id, menuData) {
+  return apiRequest(`/menus/${encodeURIComponent(id)}`, {
+    method: 'PUT',
+    body: JSON.stringify(menuData),
+  })
+}
+
+/**
+ * Menonaktifkan menu dengan soft delete (DELETE /api/v1/menus/:id — butuh JWT staf).
+ */
+export async function deleteMenu(id) {
+  return apiRequest(`/menus/${encodeURIComponent(id)}`, {
+    method: 'DELETE',
+  })
+}
+
 // ============================================================================
-// Mock sementara untuk halaman yang belum masuk tahap integrasi (Tahap 3+)
+// Mock sementara untuk halaman Rekomendasi AI (belum masuk tahap integrasi)
 // ============================================================================
-let menus = dummyMenus.map((menu) => ({ ...menu }))
+const mockMenus = dummyMenus.map((menu) => ({ ...menu }))
 
 /**
  * Mock rekomendasi publik.
  * Fase frontend memakai pencocokan kata sederhana.
  */
 export async function getMenuRecommendations(prompt, options = {}) {
-  const activeMenus = menus.filter((menu) => menu.is_active === true)
+  const activeMenus = mockMenus.filter((menu) => menu.is_active === true)
   const favorites = activeMenus.filter((menu) => menu.is_favorite === true)
   const normalizedPrompt = String(prompt ?? '').toLocaleLowerCase('id')
 
@@ -153,71 +196,5 @@ export async function getMenuRecommendations(prompt, options = {}) {
     data: {
       recommended_menus: selectedMenus,
     },
-  }
-}
-
-export async function getManageableMenus() {
-  return {
-    status: 'success',
-    message: 'Daftar menu pengelolaan berhasil dimuat.',
-    data: menus.map((menu) => ({ ...menu })),
-  }
-}
-
-export async function createMenu(menuData) {
-  const newMenu = {
-    ...menuData,
-    id: `menu-${Date.now()}`,
-    is_active: true,
-    is_available: menuData.is_available ?? true,
-    is_favorite: menuData.is_favorite ?? false,
-  }
-
-  menus = [...menus, newMenu]
-
-  return {
-    status: 'success',
-    message: 'Menu berhasil ditambahkan.',
-    data: { ...newMenu },
-  }
-}
-
-export async function updateMenu(id, menuData) {
-  const existingMenu = menus.find((menu) => menu.id === id)
-
-  if (!existingMenu) {
-    throw new Error('Menu tidak ditemukan.')
-  }
-
-  const updatedMenu = {
-    ...existingMenu,
-    ...menuData,
-    id: existingMenu.id,
-  }
-
-  menus = menus.map((menu) => (menu.id === id ? updatedMenu : menu))
-
-  return {
-    status: 'success',
-    message: 'Menu berhasil diperbarui.',
-    data: { ...updatedMenu },
-  }
-}
-
-export async function deleteMenu(id) {
-  const existingMenu = menus.find((menu) => menu.id === id)
-
-  if (!existingMenu) {
-    throw new Error('Menu tidak ditemukan.')
-  }
-
-  menus = menus.map((menu) =>
-    menu.id === id ? { ...menu, is_active: false } : menu
-  )
-
-  return {
-    status: 'success',
-    message: 'Menu berhasil dinonaktifkan.',
-    data: { ...existingMenu, is_active: false },
   }
 }
