@@ -1,0 +1,1201 @@
+preference_id,model,scenario,base_recommendations,perturbed_recommendations,jaccard_at_3,perturbed_count
+pref-00111,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00111,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00111,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-01"", ""menu-04""]",0.25,3
+pref-00111,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00111,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00111,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00111,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-06"", ""menu-04""]",0.25,3
+pref-00420,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-01""]",0.3333333333333333,3
+pref-00420,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00420,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-04""]",0.3333333333333333,3
+pref-00566,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,content,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00566,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00566,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00566,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00566,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00078,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00078,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00078,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00078,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00078,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00182,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,content,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-01"", ""menu-02""]",0.3333333333333333,3
+pref-00182,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,hybrid,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00182,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-01"", ""menu-02""]",0.3333333333333333,3
+pref-00285,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00285,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00011,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,content,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00011,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00011,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,hybrid,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00011,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00011,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00470,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-06""]",0.3333333333333333,3
+pref-00470,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00470,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-06""]",0.3333333333333333,3
+pref-00079,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,content,budget_minus_1000,"[""menu-02""]",[],0.0,0
+pref-00079,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,hybrid,budget_minus_1000,"[""menu-02""]",[],0.0,0
+pref-00079,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00079,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00350,content,budget_plus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,content,budget_minus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,content,drop_temperature,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,content,drop_sweetness,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,content,drop_category,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00350,content,incomplete_optional_filters,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00350,hybrid,budget_plus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,hybrid,budget_minus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,hybrid,drop_temperature,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,hybrid,drop_sweetness,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00350,hybrid,drop_category,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00350,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00056,content,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,content,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,content,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,content,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00056,content,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,content,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.6666666666666666,3
+pref-00056,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,hybrid,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,hybrid,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00056,hybrid,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00056,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.6666666666666666,3
+pref-00119,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00119,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00119,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00119,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00119,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00110,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,content,drop_temperature,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00110,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00110,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,hybrid,drop_temperature,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00110,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00110,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-06""]",0.3333333333333333,3
+pref-00589,content,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00589,content,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-08"", ""menu-01"", ""menu-04""]",0.5,3
+pref-00589,content,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00589,content,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00589,content,drop_category,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00589,content,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00589,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00589,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.5,3
+pref-00589,hybrid,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00589,hybrid,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00589,hybrid,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00589,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00370,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00370,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00370,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00370,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00370,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00370,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00370,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00235,content,budget_plus_1000,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,content,budget_minus_1000,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,content,drop_temperature,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,content,drop_sweetness,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,content,drop_category,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00235,content,incomplete_optional_filters,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00235,hybrid,budget_plus_1000,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,hybrid,budget_minus_1000,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,hybrid,drop_temperature,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,hybrid,drop_sweetness,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01""]",1.0,2
+pref-00235,hybrid,drop_category,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00235,hybrid,incomplete_optional_filters,"[""menu-02"", ""menu-01""]","[""menu-02"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00031,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,content,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00031,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00031,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00031,hybrid,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00031,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00213,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00213,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00213,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00213,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00213,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00213,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00213,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00185,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00185,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00185,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-06"", ""menu-08""]",0.6666666666666666,3
+pref-00185,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00185,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00185,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00185,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-06"", ""menu-08""]",0.6666666666666666,3
+pref-00087,content,budget_plus_1000,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,content,budget_minus_1000,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,content,drop_temperature,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,content,drop_sweetness,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,content,drop_category,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,content,incomplete_optional_filters,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,budget_plus_1000,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,budget_minus_1000,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,drop_temperature,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,drop_sweetness,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,drop_category,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00087,hybrid,incomplete_optional_filters,"[""menu-06"", ""menu-08"", ""menu-09""]","[""menu-06"", ""menu-08"", ""menu-09""]",1.0,3
+pref-00003,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00003,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00003,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00003,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00003,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00588,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00588,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-01"", ""menu-04""]",0.25,3
+pref-00588,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00588,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00588,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-06"", ""menu-04""]",0.25,3
+pref-00536,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00536,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00597,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00597,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00597,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00369,content,budget_plus_1000,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,content,budget_minus_1000,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,content,drop_temperature,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,content,drop_sweetness,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,content,drop_category,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,content,incomplete_optional_filters,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-01"", ""menu-04"", ""menu-05""]",1.0,3
+pref-00369,hybrid,budget_plus_1000,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,hybrid,budget_minus_1000,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,hybrid,drop_temperature,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,hybrid,drop_sweetness,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,hybrid,drop_category,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-05"", ""menu-01"", ""menu-04""]",1.0,3
+pref-00369,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-01"", ""menu-04""]","[""menu-01"", ""menu-04"", ""menu-05""]",1.0,3
+pref-00540,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00540,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00540,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00540,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00540,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00540,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00540,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00073,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00073,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00136,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00136,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00136,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00136,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00136,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00136,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00136,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00557,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,content,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,content,drop_sweetness,"[""menu-04""]","[""menu-04"", ""menu-05""]",0.5,2
+pref-00557,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,content,incomplete_optional_filters,"[""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00557,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,hybrid,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04"", ""menu-05""]",0.5,2
+pref-00557,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00557,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00438,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,content,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00438,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00438,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,hybrid,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00438,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00438,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00596,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00596,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00596,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00164,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,content,budget_minus_1000,"[""menu-01""]",[],0.0,0
+pref-00164,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,content,drop_category,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-04""]",0.3333333333333333,3
+pref-00164,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,hybrid,budget_minus_1000,"[""menu-01""]",[],0.0,0
+pref-00164,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,hybrid,drop_category,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00164,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-04""]",0.3333333333333333,3
+pref-00083,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00083,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00083,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00083,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00083,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00258,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,content,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00258,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00258,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.3333333333333333,3
+pref-00258,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00258,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00258,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00258,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.3333333333333333,3
+pref-00193,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00193,content,budget_minus_1000,"[""menu-05""]",[],0.0,0
+pref-00193,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00193,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00193,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00193,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00193,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00193,hybrid,budget_minus_1000,"[""menu-05""]",[],0.0,0
+pref-00193,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00193,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00193,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00193,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00454,content,budget_plus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,content,budget_minus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,content,drop_temperature,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,content,drop_sweetness,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,content,drop_category,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",0.6666666666666666,3
+pref-00454,content,incomplete_optional_filters,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-06"", ""menu-09""]",0.6666666666666666,3
+pref-00454,hybrid,budget_plus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,hybrid,budget_minus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,hybrid,drop_temperature,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,hybrid,drop_sweetness,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00454,hybrid,drop_category,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",0.6666666666666666,3
+pref-00454,hybrid,incomplete_optional_filters,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-06"", ""menu-09""]",0.6666666666666666,3
+pref-00133,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-06""]",0.3333333333333333,3
+pref-00133,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00133,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-04"", ""menu-06""]",0.3333333333333333,3
+pref-00516,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00516,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00516,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00442,content,budget_plus_1000,"[""menu-08""]","[""menu-08"", ""menu-09""]",0.5,2
+pref-00442,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00442,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00442,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08"", ""menu-09""]",0.5,2
+pref-00442,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00442,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00442,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00276,content,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,content,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,content,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,content,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,content,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,content,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00276,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00365,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,content,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00365,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00365,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,hybrid,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00365,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00365,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00030,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00030,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00030,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00507,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00507,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00507,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00507,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00507,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00571,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,content,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00571,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00571,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00571,hybrid,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00571,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00025,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00025,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00025,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00183,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00183,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00183,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00183,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00183,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00474,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00474,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00474,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00105,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,content,budget_minus_1000,"[""menu-08""]",[],0.0,0
+pref-00105,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00105,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00105,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,hybrid,budget_minus_1000,"[""menu-08""]",[],0.0,0
+pref-00105,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00105,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00105,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00064,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00064,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00064,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00491,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00491,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00491,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00491,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00491,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00246,content,budget_plus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,content,budget_minus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,content,drop_temperature,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,content,drop_sweetness,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,content,drop_category,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00246,content,incomplete_optional_filters,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00246,hybrid,budget_plus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,hybrid,budget_minus_1000,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,hybrid,drop_temperature,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,hybrid,drop_sweetness,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04""]",1.0,2
+pref-00246,hybrid,drop_category,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00246,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-04""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00249,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00249,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00249,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00249,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00249,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00249,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00249,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00102,content,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,content,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-01""]",0.5,1
+pref-00102,content,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,content,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00102,content,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,content,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00102,hybrid,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,hybrid,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-01""]",0.5,1
+pref-00102,hybrid,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,hybrid,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00102,hybrid,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00102,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00556,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,content,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00556,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00556,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,hybrid,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00556,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00556,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00592,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00592,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00592,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00592,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00592,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00592,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00592,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00357,content,budget_plus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,content,budget_minus_1000,"[""menu-08"", ""menu-09""]","[""menu-08""]",0.5,1
+pref-00357,content,drop_temperature,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,content,drop_sweetness,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,content,drop_category,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",0.6666666666666666,3
+pref-00357,content,incomplete_optional_filters,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-06"", ""menu-09""]",0.6666666666666666,3
+pref-00357,hybrid,budget_plus_1000,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,hybrid,budget_minus_1000,"[""menu-08"", ""menu-09""]","[""menu-08""]",0.5,1
+pref-00357,hybrid,drop_temperature,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,hybrid,drop_sweetness,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",1.0,2
+pref-00357,hybrid,drop_category,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",0.6666666666666666,3
+pref-00357,hybrid,incomplete_optional_filters,"[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-06"", ""menu-09""]",0.6666666666666666,3
+pref-00210,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,content,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00210,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00210,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00210,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00210,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00166,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,content,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00166,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00166,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00166,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00166,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00138,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,content,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00138,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00138,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00138,hybrid,drop_category,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00138,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-08"", ""menu-09""]",0.3333333333333333,3
+pref-00196,content,budget_plus_1000,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,content,budget_minus_1000,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,content,drop_temperature,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.5,3
+pref-00196,content,drop_sweetness,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,content,drop_category,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,content,incomplete_optional_filters,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.5,3
+pref-00196,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,hybrid,drop_temperature,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.5,3
+pref-00196,hybrid,drop_sweetness,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,hybrid,drop_category,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-04""]",1.0,3
+pref-00196,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05"", ""menu-04""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.5,3
+pref-00077,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00077,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00077,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00077,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00077,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00177,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00177,content,budget_minus_1000,"[""menu-01""]",[],0.0,0
+pref-00177,content,drop_temperature,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00177,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00177,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-04""]",0.5,2
+pref-00177,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-04""]",0.3333333333333333,3
+pref-00177,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00177,hybrid,budget_minus_1000,"[""menu-01""]",[],0.0,0
+pref-00177,hybrid,drop_temperature,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00177,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00177,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-04""]",0.5,2
+pref-00177,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-04""]",0.3333333333333333,3
+pref-00330,content,budget_plus_1000,"[""menu-08""]","[""menu-09"", ""menu-08""]",0.5,2
+pref-00330,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00330,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00330,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-09"", ""menu-08""]",0.5,2
+pref-00330,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00330,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00330,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00537,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00537,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00537,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00537,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00537,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00537,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00537,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00549,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00549,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00549,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00549,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00549,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00549,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00549,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00071,content,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,content,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,content,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,content,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00071,content,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,content,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00071,hybrid,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,hybrid,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,hybrid,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,hybrid,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00071,hybrid,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00071,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-06"", ""menu-04""]",0.25,3
+pref-00562,content,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,content,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,content,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,content,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00562,content,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,content,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00562,hybrid,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,hybrid,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,hybrid,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,hybrid,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-06"", ""menu-04""]",0.25,3
+pref-00562,hybrid,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00562,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-06"", ""menu-04""]",0.25,3
+pref-00590,content,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,content,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,content,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,content,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00590,content,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,content,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00590,hybrid,budget_plus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,hybrid,budget_minus_1000,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,hybrid,drop_temperature,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,hybrid,drop_sweetness,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00590,hybrid,drop_category,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-01""]",1.0,2
+pref-00590,hybrid,incomplete_optional_filters,"[""menu-05"", ""menu-01""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00082,content,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,content,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-08"", ""menu-06""]",0.6666666666666666,2
+pref-00082,content,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,content,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,content,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,content,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-06"", ""menu-08""]",1.0,3
+pref-00082,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-08"", ""menu-06""]",0.6666666666666666,2
+pref-00082,hybrid,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,hybrid,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,hybrid,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00082,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-06"", ""menu-08""]",1.0,3
+pref-00317,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00317,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00305,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00305,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00007,content,budget_plus_1000,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-08"", ""menu-09"", ""menu-01""]",1.0,3
+pref-00007,content,budget_minus_1000,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-08"", ""menu-09"", ""menu-01""]",1.0,3
+pref-00007,content,drop_temperature,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-08"", ""menu-09"", ""menu-01""]",1.0,3
+pref-00007,content,drop_sweetness,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-08"", ""menu-09"", ""menu-01""]",1.0,3
+pref-00007,content,drop_category,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-08"", ""menu-09"", ""menu-01""]",1.0,3
+pref-00007,content,incomplete_optional_filters,"[""menu-08"", ""menu-09"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00007,hybrid,budget_plus_1000,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-08"", ""menu-09"", ""menu-06""]",1.0,3
+pref-00007,hybrid,budget_minus_1000,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-08"", ""menu-09"", ""menu-06""]",1.0,3
+pref-00007,hybrid,drop_temperature,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-08"", ""menu-09"", ""menu-06""]",1.0,3
+pref-00007,hybrid,drop_sweetness,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-08"", ""menu-09"", ""menu-06""]",1.0,3
+pref-00007,hybrid,drop_category,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-08"", ""menu-09"", ""menu-06""]",1.0,3
+pref-00007,hybrid,incomplete_optional_filters,"[""menu-08"", ""menu-09"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00424,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00424,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00424,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00424,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00424,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00375,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00375,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00375,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00375,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00375,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00430,content,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,content,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-08"", ""menu-06""]",0.6666666666666666,2
+pref-00430,content,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,content,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,content,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,content,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-06"", ""menu-08""]",1.0,3
+pref-00430,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-08"", ""menu-06""]",0.6666666666666666,2
+pref-00430,hybrid,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,hybrid,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,hybrid,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00430,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-06"", ""menu-08""]",1.0,3
+pref-00538,content,budget_plus_1000,"[""menu-04""]","[""menu-04"", ""menu-05""]",0.5,2
+pref-00538,content,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,content,drop_category,"[""menu-04""]","[""menu-04"", ""menu-01""]",0.5,2
+pref-00538,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-01"", ""menu-02""]",0.3333333333333333,3
+pref-00538,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04"", ""menu-05""]",0.5,2
+pref-00538,hybrid,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00538,hybrid,drop_category,"[""menu-04""]","[""menu-04"", ""menu-01""]",0.5,2
+pref-00538,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-01"", ""menu-02""]",0.3333333333333333,3
+pref-00313,content,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,content,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,content,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,content,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00313,content,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,content,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00313,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,hybrid,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,hybrid,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00313,hybrid,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00313,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00239,content,budget_plus_1000,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,content,budget_minus_1000,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,content,drop_temperature,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,content,drop_sweetness,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00239,content,drop_category,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,content,incomplete_optional_filters,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00239,hybrid,budget_plus_1000,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,hybrid,budget_minus_1000,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,hybrid,drop_temperature,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,hybrid,drop_sweetness,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00239,hybrid,drop_category,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04""]",1.0,2
+pref-00239,hybrid,incomplete_optional_filters,"[""menu-06"", ""menu-04""]","[""menu-06"", ""menu-04"", ""menu-01""]",0.6666666666666666,3
+pref-00560,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00560,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00560,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00560,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00560,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00560,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00560,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00433,content,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00433,content,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00433,content,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00433,content,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00433,content,drop_category,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-08"", ""menu-01""]",1.0,3
+pref-00433,content,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-01""]","[""menu-09"", ""menu-01"", ""menu-04""]",0.5,3
+pref-00433,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00433,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00433,hybrid,drop_temperature,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00433,hybrid,drop_sweetness,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00433,hybrid,drop_category,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-08"", ""menu-06""]",1.0,3
+pref-00433,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08"", ""menu-06""]","[""menu-09"", ""menu-06"", ""menu-04""]",0.5,3
+pref-00287,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,content,drop_temperature,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00287,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00287,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00287,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,hybrid,drop_temperature,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00287,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00287,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00287,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00427,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00427,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00427,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00427,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00427,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00599,content,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,content,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,content,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,content,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00599,content,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,content,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.6666666666666666,3
+pref-00599,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,hybrid,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,hybrid,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00599,hybrid,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00599,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-02""]",0.6666666666666666,3
+pref-00362,content,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,content,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,content,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,content,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00362,content,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00362,content,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00362,hybrid,budget_plus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,hybrid,budget_minus_1000,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,hybrid,drop_temperature,"[""menu-05""]","[""menu-05""]",1.0,1
+pref-00362,hybrid,drop_sweetness,"[""menu-05""]","[""menu-05"", ""menu-04""]",0.5,2
+pref-00362,hybrid,drop_category,"[""menu-05""]","[""menu-05"", ""menu-01""]",0.5,2
+pref-00362,hybrid,incomplete_optional_filters,"[""menu-05""]","[""menu-05"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00074,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,content,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00074,content,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00074,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,hybrid,budget_minus_1000,"[""menu-04""]",[],0.0,0
+pref-00074,hybrid,drop_temperature,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00074,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02""]",0.5,2
+pref-00040,content,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,content,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,content,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,content,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,content,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00040,content,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-01""]",0.3333333333333333,3
+pref-00040,hybrid,budget_plus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,hybrid,budget_minus_1000,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,hybrid,drop_temperature,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,hybrid,drop_sweetness,"[""menu-08""]","[""menu-08""]",1.0,1
+pref-00040,hybrid,drop_category,"[""menu-08""]","[""menu-08"", ""menu-06""]",0.5,2
+pref-00040,hybrid,incomplete_optional_filters,"[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",0.3333333333333333,3
+pref-00156,content,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,content,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,content,drop_temperature,"[""menu-04""]","[""menu-04"", ""menu-02"", ""menu-06""]",0.3333333333333333,3
+pref-00156,content,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,content,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,content,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-02"", ""menu-06""]",0.3333333333333333,3
+pref-00156,hybrid,budget_plus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,hybrid,budget_minus_1000,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,hybrid,drop_temperature,"[""menu-04""]","[""menu-04"", ""menu-06"", ""menu-02""]",0.3333333333333333,3
+pref-00156,hybrid,drop_sweetness,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,hybrid,drop_category,"[""menu-04""]","[""menu-04""]",1.0,1
+pref-00156,hybrid,incomplete_optional_filters,"[""menu-04""]","[""menu-04"", ""menu-06"", ""menu-02""]",0.3333333333333333,3
+pref-00219,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,content,budget_minus_1000,"[""menu-02""]",[],0.0,0
+pref-00219,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,hybrid,budget_minus_1000,"[""menu-02""]",[],0.0,0
+pref-00219,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00219,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,content,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,budget_plus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,budget_minus_1000,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,drop_temperature,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,drop_sweetness,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,drop_category,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00371,hybrid,incomplete_optional_filters,"[""menu-02""]","[""menu-02""]",1.0,1
+pref-00211,content,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,content,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,content,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,content,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00211,content,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,content,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00211,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,hybrid,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,hybrid,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.6666666666666666,3
+pref-00211,hybrid,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00211,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01"", ""menu-04""]",0.6666666666666666,3
+pref-00236,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,content,drop_temperature,"[""menu-01""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00236,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00236,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00236,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,hybrid,drop_temperature,"[""menu-01""]","[""menu-02"", ""menu-01""]",0.5,2
+pref-00236,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00236,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05"", ""menu-04""]",0.3333333333333333,3
+pref-00236,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00547,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00547,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00547,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00547,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00547,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00061,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00061,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-01""]",0.6666666666666666,3
+pref-00061,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00061,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00061,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00301,content,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,content,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01""]",0.5,1
+pref-00301,content,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,content,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.6666666666666666,3
+pref-00301,content,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,content,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.6666666666666666,3
+pref-00301,hybrid,budget_plus_1000,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,hybrid,budget_minus_1000,"[""menu-01"", ""menu-05""]","[""menu-01""]",0.5,1
+pref-00301,hybrid,drop_temperature,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,hybrid,drop_sweetness,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.6666666666666666,3
+pref-00301,hybrid,drop_category,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",1.0,2
+pref-00301,hybrid,incomplete_optional_filters,"[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-04"", ""menu-05""]",0.6666666666666666,3
+pref-00260,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,content,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00260,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00260,content,incomplete_optional_filters,"[""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00260,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00260,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00260,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00260,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00281,content,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,content,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00281,content,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,content,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,content,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00281,content,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00281,hybrid,budget_plus_1000,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,hybrid,budget_minus_1000,"[""menu-09"", ""menu-08""]","[""menu-08""]",0.5,1
+pref-00281,hybrid,drop_temperature,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,hybrid,drop_sweetness,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08""]",1.0,2
+pref-00281,hybrid,drop_category,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00281,hybrid,incomplete_optional_filters,"[""menu-09"", ""menu-08""]","[""menu-09"", ""menu-08"", ""menu-06""]",0.6666666666666666,3
+pref-00229,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,content,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00229,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00229,content,incomplete_optional_filters,"[""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00229,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00229,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01"", ""menu-02""]",0.5,2
+pref-00229,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00229,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-02"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00012,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,content,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00012,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,content,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00012,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,hybrid,drop_temperature,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00012,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,hybrid,drop_category,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00012,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-02""]",0.3333333333333333,3
+pref-00413,content,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,content,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,content,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,content,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,content,drop_category,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00413,content,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-01"", ""menu-04""]",0.3333333333333333,3
+pref-00413,hybrid,budget_plus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,hybrid,budget_minus_1000,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,hybrid,drop_temperature,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,hybrid,drop_sweetness,"[""menu-06""]","[""menu-06""]",1.0,1
+pref-00413,hybrid,drop_category,"[""menu-06""]","[""menu-06"", ""menu-04""]",0.5,2
+pref-00413,hybrid,incomplete_optional_filters,"[""menu-06""]","[""menu-06"", ""menu-04"", ""menu-01""]",0.3333333333333333,3
+pref-00084,content,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,content,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,content,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,content,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,content,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00084,content,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3
+pref-00084,hybrid,budget_plus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,hybrid,budget_minus_1000,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,hybrid,drop_temperature,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,hybrid,drop_sweetness,"[""menu-01""]","[""menu-01""]",1.0,1
+pref-00084,hybrid,drop_category,"[""menu-01""]","[""menu-01"", ""menu-05""]",0.5,2
+pref-00084,hybrid,incomplete_optional_filters,"[""menu-01""]","[""menu-01"", ""menu-02"", ""menu-05""]",0.3333333333333333,3

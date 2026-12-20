@@ -1,0 +1,301 @@
+preference_id,model,query_text,relevant_menu_ids,recommended_menu_ids,recommended_names,scores
+pref-00001,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp21.598, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.388633]
+pref-00001,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp21.598, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.498243]
+pref-00005,content,"Carikan saya kategori non-kopi, budget maksimal Rp22.733, rasa matcha.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.414988, 0.184109]"
+pref-00005,hybrid,"Carikan saya kategori non-kopi, budget maksimal Rp22.733, rasa matcha.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.518413, 0.346151]"
+pref-00011,content,"Carikan saya disajikan dingin, kemanisan tinggi, budget maksimal Rp14.276, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.402493]
+pref-00011,hybrid,"Carikan saya disajikan dingin, kemanisan tinggi, budget maksimal Rp14.276, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.520858]
+pref-00012,content,"Saya ingin menu disajikan hangat, kemanisan tinggi, budget maksimal Rp17.936, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.43651]
+pref-00012,hybrid,"Saya ingin menu disajikan hangat, kemanisan tinggi, budget maksimal Rp17.936, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.549208]
+pref-00013,content,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp23.401, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00013,hybrid,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp23.401, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00016,content,"Lagi ingin kategori non-kopi, kemanisan tinggi, budget maksimal Rp14.716, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.33752]
+pref-00016,hybrid,"Lagi ingin kategori non-kopi, kemanisan tinggi, budget maksimal Rp14.716, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.468879]
+pref-00019,content,"Lagi ingin kategori kopi, kemanisan sedang, budget maksimal Rp19.011, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.387884]
+pref-00019,hybrid,"Lagi ingin kategori kopi, kemanisan sedang, budget maksimal Rp19.011, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.505167]
+pref-00027,content,"Saya ingin menu kategori non-kopi, disajikan dingin, budget maksimal Rp14.661, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00027,hybrid,"Saya ingin menu kategori non-kopi, disajikan dingin, budget maksimal Rp14.661, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00032,content,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp21.569, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.348046]
+pref-00032,hybrid,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp21.569, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.46486]
+pref-00037,content,"Carikan saya kategori kopi, kemanisan sedang, budget maksimal Rp18.737, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.229236]
+pref-00037,hybrid,"Carikan saya kategori kopi, kemanisan sedang, budget maksimal Rp18.737, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.378249]
+pref-00041,content,"Tolong rekomendasikan kategori kopi, disajikan dingin, budget maksimal Rp20.914, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00041,hybrid,"Tolong rekomendasikan kategori kopi, disajikan dingin, budget maksimal Rp20.914, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00043,content,"Carikan saya kategori makanan, budget maksimal Rp23.957, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.354213]
+pref-00043,hybrid,"Carikan saya kategori makanan, budget maksimal Rp23.957, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.470707]
+pref-00045,content,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.433, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00045,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.433, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00046,content,"Lagi ingin disajikan dingin, budget maksimal Rp19.809, rasa susu.","[""menu-01"", ""menu-04""]","[""menu-04"", ""menu-01""]",Es Teh Tarik | Es Kopi Susu,"[0.307991, 0.235837]"
+pref-00046,hybrid,"Lagi ingin disajikan dingin, budget maksimal Rp19.809, rasa susu.","[""menu-01"", ""menu-04""]","[""menu-04"", ""menu-01""]",Es Teh Tarik | Es Kopi Susu,"[0.445256, 0.38353]"
+pref-00048,content,"Lagi ingin disajikan hangat, budget maksimal Rp15.951, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.43651]
+pref-00048,hybrid,"Lagi ingin disajikan hangat, budget maksimal Rp15.951, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.549208]
+pref-00056,content,"Tolong rekomendasikan disajikan dingin, kemanisan sedang, budget maksimal Rp22.803, rasa kopi.","[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",Es Kopi Susu | Matcha Latte Dingin,"[0.325841, 0.21479]"
+pref-00056,hybrid,"Tolong rekomendasikan disajikan dingin, kemanisan sedang, budget maksimal Rp22.803, rasa kopi.","[""menu-01"", ""menu-05""]","[""menu-01"", ""menu-05""]",Es Kopi Susu | Matcha Latte Dingin,"[0.455533, 0.358254]"
+pref-00063,content,"Tolong rekomendasikan kategori snack, kemanisan tinggi, budget maksimal Rp15.157, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.325701]
+pref-00063,hybrid,"Tolong rekomendasikan kategori snack, kemanisan tinggi, budget maksimal Rp15.157, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.460561]
+pref-00065,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.543, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.243327, 0.229235]"
+pref-00065,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.543, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.378447, 0.370724]"
+pref-00066,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.418, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00066,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.418, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00071,content,"Carikan saya kemanisan sedang, budget maksimal Rp28.607, rasa matcha.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.391809, 0.07]"
+pref-00071,hybrid,"Carikan saya kemanisan sedang, budget maksimal Rp28.607, rasa matcha.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.49987, 0.25086]"
+pref-00074,content,"Carikan saya kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.856, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00074,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.856, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00077,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp31.510, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.243327, 0.229235]"
+pref-00077,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp31.510, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.378447, 0.370724]"
+pref-00089,content,"Carikan saya kategori makanan, budget maksimal Rp21.469, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.264399]
+pref-00089,hybrid,"Carikan saya kategori makanan, budget maksimal Rp21.469, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.398856]
+pref-00090,content,"Saya ingin menu kategori kopi, disajikan dingin, budget maksimal Rp24.673, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00090,hybrid,"Saya ingin menu kategori kopi, disajikan dingin, budget maksimal Rp24.673, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00092,content,"Tolong rekomendasikan kategori non-kopi, kemanisan sedang, budget maksimal Rp22.653, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.414988]
+pref-00092,hybrid,"Tolong rekomendasikan kategori non-kopi, kemanisan sedang, budget maksimal Rp22.653, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.518413]
+pref-00098,content,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp14.672, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.4733]
+pref-00098,hybrid,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp14.672, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.567739]
+pref-00105,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp19.666, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.388633]
+pref-00105,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp19.666, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.498243]
+pref-00108,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp18.143, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00108,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp18.143, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00110,content,"Lagi ingin disajikan panas, budget maksimal Rp21.191, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439767]
+pref-00110,hybrid,"Lagi ingin disajikan panas, budget maksimal Rp21.191, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540912]
+pref-00115,content,"Saya ingin menu budget maksimal Rp24.388, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-01""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Es Kopi Susu,"[0.320711, 0.159399, 0.0]"
+pref-00115,hybrid,"Saya ingin menu budget maksimal Rp24.388, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.440355, 0.314856, 0.2]"
+pref-00121,content,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp31.445, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.390007, 0.263145]"
+pref-00121,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp31.445, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.498428, 0.409379]"
+pref-00125,content,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp19.676, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00125,hybrid,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp19.676, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00131,content,"Tolong rekomendasikan kategori kopi, kemanisan sedang, budget maksimal Rp27.533, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.387884]
+pref-00131,hybrid,"Tolong rekomendasikan kategori kopi, kemanisan sedang, budget maksimal Rp27.533, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.505167]
+pref-00132,content,"Lagi ingin disajikan hangat, budget maksimal Rp25.432, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop | Pisang Goreng Keju,"[0.316735, 0.225827, 0.074211]"
+pref-00132,hybrid,"Lagi ingin disajikan hangat, budget maksimal Rp25.432, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop | Pisang Goreng Keju,"[0.440724, 0.364447, 0.259368]"
+pref-00133,content,"Lagi ingin kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp16.004, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.490525]
+pref-00133,hybrid,"Lagi ingin kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp16.004, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.581519]
+pref-00136,content,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp21.807, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.414988]
+pref-00136,hybrid,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp21.807, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.518413]
+pref-00139,content,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp23.708, rasa matcha.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.43345, 0.111198]"
+pref-00139,hybrid,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp23.708, rasa matcha.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.533183, 0.283818]"
+pref-00147,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.274, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00147,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.274, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00152,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.140, rasa mie.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop,"[0.388633, 0.105986]"
+pref-00152,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.140, rasa mie.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop,"[0.498243, 0.268575]"
+pref-00157,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.390, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00157,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.390, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00161,content,"Carikan saya kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.591, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.390007]
+pref-00161,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.591, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.498428]
+pref-00163,content,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp33.931, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00163,hybrid,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp33.931, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00165,content,"Lagi ingin kategori kopi, kemanisan sedang, budget maksimal Rp27.685, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.387884]
+pref-00165,hybrid,"Lagi ingin kategori kopi, kemanisan sedang, budget maksimal Rp27.685, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.505167]
+pref-00166,content,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp22.378, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00166,hybrid,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp22.378, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00168,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.398, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.330827, 0.211735]"
+pref-00168,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp24.398, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.448447, 0.356724]"
+pref-00176,content,"Lagi ingin kategori kopi, disajikan dingin, budget maksimal Rp20.396, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00176,hybrid,"Lagi ingin kategori kopi, disajikan dingin, budget maksimal Rp20.396, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00183,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.650, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00183,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.650, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00185,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.392, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00185,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.392, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00186,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp26.511, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00186,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp26.511, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00191,content,"Tolong rekomendasikan kategori makanan, budget maksimal Rp25.690, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.233211, 0.176899]"
+pref-00191,hybrid,"Tolong rekomendasikan kategori makanan, budget maksimal Rp25.690, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.370355, 0.328856]"
+pref-00194,content,"Carikan saya disajikan hangat, budget maksimal Rp24.224, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.390365, 0.133294, 0.066305]"
+pref-00194,hybrid,"Carikan saya disajikan hangat, budget maksimal Rp24.224, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.496078, 0.293972, 0.253044]"
+pref-00197,content,"Tolong rekomendasikan kategori kopi, disajikan dingin, budget maksimal Rp26.176, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00197,hybrid,"Tolong rekomendasikan kategori kopi, disajikan dingin, budget maksimal Rp26.176, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00209,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.437, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.243327, 0.229235]"
+pref-00209,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.437, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.378447, 0.370724]"
+pref-00210,content,"Tolong rekomendasikan kategori kopi, kemanisan rendah, budget maksimal Rp20.930, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00210,hybrid,"Tolong rekomendasikan kategori kopi, kemanisan rendah, budget maksimal Rp20.930, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00212,content,"Carikan saya kategori non-kopi, kemanisan tinggi, budget maksimal Rp21.311, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.35528]
+pref-00212,hybrid,"Carikan saya kategori non-kopi, kemanisan tinggi, budget maksimal Rp21.311, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.483087]
+pref-00218,content,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp16.817, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00218,hybrid,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp16.817, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00225,content,"Saya ingin menu disajikan panas, budget maksimal Rp12.509, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439767]
+pref-00225,hybrid,"Saya ingin menu disajikan panas, budget maksimal Rp12.509, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540912]
+pref-00228,content,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp23.428, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.388633]
+pref-00228,hybrid,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp23.428, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.498243]
+pref-00230,content,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp14.172, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00230,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp14.172, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00235,content,"Saya ingin menu kategori kopi, budget maksimal Rp19.335, rasa pekat.","[""menu-01"", ""menu-02""]","[""menu-02"", ""menu-01""]",Kopi Tubruk Selerasa | Es Kopi Susu,"[0.4733, 0.150139]"
+pref-00235,hybrid,"Saya ingin menu kategori kopi, budget maksimal Rp19.335, rasa pekat.","[""menu-01"", ""menu-02""]","[""menu-02"", ""menu-01""]",Kopi Tubruk Selerasa | Es Kopi Susu,"[0.567739, 0.314971]"
+pref-00241,content,"Tolong rekomendasikan disajikan hangat, kemanisan tinggi, budget maksimal Rp18.520, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.43651]
+pref-00241,hybrid,"Tolong rekomendasikan disajikan hangat, kemanisan tinggi, budget maksimal Rp18.520, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.549208]
+pref-00245,content,"Saya ingin menu budget maksimal Rp19.305, rasa gurih.","[""menu-08""]","[""menu-08"", ""menu-01"", ""menu-04""]",Indomie Goreng Telur Kornet | Es Kopi Susu | Es Teh Tarik,"[0.264399, 0.0, 0.0]"
+pref-00245,hybrid,"Saya ingin menu budget maksimal Rp19.305, rasa gurih.","[""menu-08""]","[""menu-08"", ""menu-06"", ""menu-04""]",Indomie Goreng Telur Kornet | Pisang Goreng Keju | Es Teh Tarik,"[0.398856, 0.2, 0.198863]"
+pref-00251,content,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp28.076, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.389862]
+pref-00251,hybrid,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp28.076, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.511889]
+pref-00252,content,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp19.676, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.490525]
+pref-00252,hybrid,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp19.676, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.581519]
+pref-00253,content,"Lagi ingin kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp33.815, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.442521]
+pref-00253,hybrid,"Lagi ingin kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp33.815, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.554017]
+pref-00256,content,"Carikan saya kategori kopi, disajikan panas, budget maksimal Rp15.867, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00256,hybrid,"Carikan saya kategori kopi, disajikan panas, budget maksimal Rp15.867, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00259,content,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.425, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00259,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.425, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00267,content,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.850, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00267,hybrid,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.850, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00272,content,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.374, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00272,hybrid,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.374, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00277,content,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp23.498, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.389862]
+pref-00277,hybrid,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp23.498, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.511889]
+pref-00281,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.451, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.243327, 0.229235]"
+pref-00281,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.451, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.378447, 0.370724]"
+pref-00283,content,"Saya ingin menu kategori makanan, budget maksimal Rp24.446, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.320711, 0.159399]"
+pref-00283,hybrid,"Saya ingin menu kategori makanan, budget maksimal Rp24.446, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.440355, 0.314856]"
+pref-00285,content,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.565, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.322437]
+pref-00285,hybrid,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.565, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.447048]
+pref-00286,content,"Lagi ingin kategori kopi, kemanisan rendah, budget maksimal Rp15.137, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00286,hybrid,"Lagi ingin kategori kopi, kemanisan rendah, budget maksimal Rp15.137, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00288,content,"Carikan saya kategori snack, kemanisan tinggi, budget maksimal Rp25.223, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.353345]
+pref-00288,hybrid,"Carikan saya kategori snack, kemanisan tinggi, budget maksimal Rp25.223, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.482676]
+pref-00296,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.741, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.330827, 0.211735]"
+pref-00296,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.741, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.448447, 0.356724]"
+pref-00303,content,"Saya ingin menu kategori makanan, budget maksimal Rp19.408, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.354213]
+pref-00303,hybrid,"Saya ingin menu kategori makanan, budget maksimal Rp19.408, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.470707]
+pref-00305,content,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp23.518, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00305,hybrid,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp23.518, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00306,content,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp33.795, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00306,hybrid,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp33.795, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00311,content,"Tolong rekomendasikan kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp27.613, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00311,hybrid,"Tolong rekomendasikan kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp27.613, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00314,content,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp29.162, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.322437]
+pref-00314,hybrid,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp29.162, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.447048]
+pref-00317,content,"Carikan saya kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.157, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.490525]
+pref-00317,hybrid,"Carikan saya kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.157, rasa pekat.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.581519]
+pref-00329,content,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp24.161, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.348046]
+pref-00329,hybrid,"Saya ingin menu kategori non-kopi, kemanisan sedang, budget maksimal Rp24.161, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.46486]
+pref-00330,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp23.139, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.229235]
+pref-00330,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp23.139, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.370724]
+pref-00332,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.808, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00332,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.808, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00338,content,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp34.712, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.442521]
+pref-00338,hybrid,"Saya ingin menu kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp34.712, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.554017]
+pref-00345,content,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.697, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.449717]
+pref-00345,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.697, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.546196]
+pref-00348,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp23.404, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.388633]
+pref-00348,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp23.404, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.498243]
+pref-00350,content,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp24.721, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.390007, 0.263145]"
+pref-00350,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp24.721, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.498428, 0.409379]"
+pref-00355,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.220, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00355,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.220, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00361,content,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.850, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00361,hybrid,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.850, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00365,content,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.204, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00365,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.204, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00371,content,"Saya ingin menu disajikan panas, kemanisan rendah, budget maksimal Rp13.766, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.423976]
+pref-00371,hybrid,"Saya ingin menu disajikan panas, kemanisan rendah, budget maksimal Rp13.766, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.528279]
+pref-00372,content,"Carikan saya kategori kopi, disajikan panas, budget maksimal Rp19.644, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00372,hybrid,"Carikan saya kategori kopi, disajikan panas, budget maksimal Rp19.644, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00373,content,"Saya ingin menu disajikan dingin, budget maksimal Rp28.394, rasa susu.","[""menu-01"", ""menu-04"", ""menu-05""]","[""menu-04"", ""menu-05"", ""menu-01""]",Es Teh Tarik | Matcha Latte Dingin | Es Kopi Susu,"[0.307991, 0.249729, 0.235837]"
+pref-00373,hybrid,"Saya ingin menu disajikan dingin, budget maksimal Rp28.394, rasa susu.","[""menu-01"", ""menu-04"", ""menu-05""]","[""menu-04"", ""menu-05"", ""menu-01""]",Es Teh Tarik | Matcha Latte Dingin | Es Kopi Susu,"[0.445256, 0.386206, 0.38353]"
+pref-00376,content,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp24.806, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00376,hybrid,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp24.806, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00379,content,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp16.708, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00379,hybrid,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp16.708, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00387,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp21.163, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.229235]
+pref-00387,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp21.163, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.370724]
+pref-00392,content,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.542, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00392,hybrid,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.542, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00397,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.333, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00397,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.333, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00401,content,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.758, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00401,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.758, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00403,content,"Tolong rekomendasikan kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp15.066, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.345797]
+pref-00403,hybrid,"Tolong rekomendasikan kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp15.066, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.475501]
+pref-00405,content,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.204, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00405,hybrid,"Lagi ingin kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.204, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00406,content,"Tolong rekomendasikan kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp19.363, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00406,hybrid,"Tolong rekomendasikan kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp19.363, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00408,content,"Saya ingin menu disajikan hangat, kemanisan tinggi, budget maksimal Rp32.332, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.43651]
+pref-00408,hybrid,"Saya ingin menu disajikan hangat, kemanisan tinggi, budget maksimal Rp32.332, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.549208]
+pref-00416,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp21.811, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.229235]
+pref-00416,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp21.811, rasa gurih.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.370724]
+pref-00423,content,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp15.698, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.322437]
+pref-00423,hybrid,"Saya ingin menu kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp15.698, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.447048]
+pref-00425,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.709, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.330827, 0.211735]"
+pref-00425,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.709, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.448447, 0.356724]"
+pref-00426,content,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp20.875, rasa matcha.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.449717, 0.201694]"
+pref-00426,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp20.875, rasa matcha.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.546196, 0.360218]"
+pref-00431,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.322, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.334967]
+pref-00431,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp22.322, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.462834]
+pref-00434,content,"Carikan saya kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp21.110, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.389862]
+pref-00434,hybrid,"Carikan saya kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp21.110, rasa renyah.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.511889]
+pref-00437,content,"Lagi ingin kemanisan rendah, budget maksimal Rp27.215, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00437,hybrid,"Lagi ingin kemanisan rendah, budget maksimal Rp27.215, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00449,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp26.461, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.247467]
+pref-00449,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp26.461, rasa kopi.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.392834]
+pref-00450,content,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.081, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.362217]
+pref-00450,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp21.081, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.476196]
+pref-00452,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.917, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00452,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.917, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00458,content,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.121, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00458,hybrid,"Lagi ingin kategori makanan, disajikan hangat, budget maksimal Rp24.121, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00465,content,"Carikan saya kategori non-kopi, kemanisan sedang, budget maksimal Rp23.782, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.348046]
+pref-00465,hybrid,"Carikan saya kategori non-kopi, kemanisan sedang, budget maksimal Rp23.782, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.46486]
+pref-00468,content,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.085, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00468,hybrid,"Carikan saya kategori non-kopi, disajikan dingin, budget maksimal Rp14.085, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00470,content,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp16.873, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.402428]
+pref-00470,hybrid,"Saya ingin menu kategori kopi, kemanisan rendah, budget maksimal Rp16.873, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.511041]
+pref-00475,content,"Lagi ingin disajikan dingin, kemanisan tinggi, budget maksimal Rp30.279, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.402493]
+pref-00475,hybrid,"Lagi ingin disajikan dingin, kemanisan tinggi, budget maksimal Rp30.279, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.520858]
+pref-00481,content,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.670, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.390007]
+pref-00481,hybrid,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp20.670, rasa susu.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.498428]
+pref-00485,content,"Lagi ingin kategori kopi, disajikan panas, budget maksimal Rp13.788, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00485,hybrid,"Lagi ingin kategori kopi, disajikan panas, budget maksimal Rp13.788, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00491,content,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp22.284, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.388633]
+pref-00491,hybrid,"Carikan saya kategori makanan, disajikan hangat, budget maksimal Rp22.284, rasa mie.","[""menu-08""]","[""menu-08""]",Indomie Goreng Telur Kornet,[0.498243]
+pref-00492,content,"Lagi ingin kategori non-kopi, kemanisan sedang, budget maksimal Rp21.043, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.327488]
+pref-00492,hybrid,"Lagi ingin kategori non-kopi, kemanisan sedang, budget maksimal Rp21.043, rasa matcha.","[""menu-05""]","[""menu-05""]",Matcha Latte Dingin,[0.448413]
+pref-00493,content,"Saya ingin menu kategori snack, kemanisan tinggi, budget maksimal Rp33.164, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.413201]
+pref-00493,hybrid,"Saya ingin menu kategori snack, kemanisan tinggi, budget maksimal Rp33.164, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.530561]
+pref-00496,content,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp30.279, rasa susu.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.354729, 0.235837]"
+pref-00496,hybrid,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp30.279, rasa susu.","[""menu-01"", ""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.470206, 0.38353]"
+pref-00499,content,"Tolong rekomendasikan disajikan hangat, budget maksimal Rp24.303, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.390365, 0.133294, 0.066305]"
+pref-00499,hybrid,"Tolong rekomendasikan disajikan hangat, budget maksimal Rp24.303, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.496078, 0.293972, 0.253044]"
+pref-00507,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp33.695, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.243327, 0.229235]"
+pref-00507,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp33.695, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.378447, 0.370724]"
+pref-00512,content,"Tolong rekomendasikan kategori snack, disajikan hangat, budget maksimal Rp24.652, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.355021]
+pref-00512,hybrid,"Tolong rekomendasikan kategori snack, disajikan hangat, budget maksimal Rp24.652, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.484017]
+pref-00517,content,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp18.751, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.390886]
+pref-00517,hybrid,"Carikan saya kategori kopi, disajikan dingin, kemanisan sedang, budget maksimal Rp18.751, rasa susu.","[""menu-01""]","[""menu-01""]",Es Kopi Susu,[0.507569]
+pref-00521,content,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp14.423, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00521,hybrid,"Lagi ingin kategori non-kopi, disajikan dingin, budget maksimal Rp14.423, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00523,content,"Lagi ingin kategori makanan, budget maksimal Rp33.676, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop,"[0.264399, 0.215711]"
+pref-00523,hybrid,"Lagi ingin kategori makanan, budget maksimal Rp33.676, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop,"[0.398856, 0.356355]"
+pref-00525,content,"Carikan saya disajikan hangat, budget maksimal Rp29.314, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop | Pisang Goreng Keju,"[0.316735, 0.225827, 0.074211]"
+pref-00525,hybrid,"Carikan saya disajikan hangat, budget maksimal Rp29.314, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-08"", ""menu-09"", ""menu-06""]",Indomie Goreng Telur Kornet | Nasi Goreng Warkop | Pisang Goreng Keju,"[0.440724, 0.364447, 0.259368]"
+pref-00526,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp29.481, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00526,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp29.481, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00528,content,"Tolong rekomendasikan disajikan dingin, kemanisan sedang, budget maksimal Rp27.035, rasa kopi.","[""menu-01""]","[""menu-01"", ""menu-05""]",Es Kopi Susu | Matcha Latte Dingin,"[0.238341, 0.14479]"
+pref-00528,hybrid,"Tolong rekomendasikan disajikan dingin, kemanisan sedang, budget maksimal Rp27.035, rasa kopi.","[""menu-01""]","[""menu-01"", ""menu-05""]",Es Kopi Susu | Matcha Latte Dingin,"[0.385533, 0.302254]"
+pref-00536,content,"Lagi ingin kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.519, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.439104]
+pref-00536,hybrid,"Lagi ingin kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp13.519, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.540381]
+pref-00543,content,"Tolong rekomendasikan kategori non-kopi, kemanisan tinggi, budget maksimal Rp19.436, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.35528]
+pref-00543,hybrid,"Tolong rekomendasikan kategori non-kopi, kemanisan tinggi, budget maksimal Rp19.436, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.483087]
+pref-00545,content,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp21.692, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.322437]
+pref-00545,hybrid,"Tolong rekomendasikan kategori kopi, disajikan panas, kemanisan rendah, budget maksimal Rp21.692, rasa kopi.","[""menu-02""]","[""menu-02""]",Kopi Tubruk Selerasa,[0.447048]
+pref-00546,content,"Tolong rekomendasikan disajikan hangat, budget maksimal Rp24.207, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.330827, 0.211735, 0.074211]"
+pref-00546,hybrid,"Tolong rekomendasikan disajikan hangat, budget maksimal Rp24.207, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.448447, 0.356724, 0.259368]"
+pref-00551,content,"Tolong rekomendasikan kategori non-kopi, disajikan dingin, budget maksimal Rp33.813, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.390007, 0.263145]"
+pref-00551,hybrid,"Tolong rekomendasikan kategori non-kopi, disajikan dingin, budget maksimal Rp33.813, rasa susu.","[""menu-04"", ""menu-05""]","[""menu-05"", ""menu-04""]",Matcha Latte Dingin | Es Teh Tarik,"[0.498428, 0.409379]"
+pref-00554,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.791, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.390365, 0.133294]"
+pref-00554,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.791, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.496078, 0.293972]"
+pref-00557,content,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp31.317, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.368145]
+pref-00557,hybrid,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp31.317, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.493379]
+pref-00569,content,"Lagi ingin kategori non-kopi, kemanisan tinggi, budget maksimal Rp14.821, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.35528]
+pref-00569,hybrid,"Lagi ingin kategori non-kopi, kemanisan tinggi, budget maksimal Rp14.821, rasa susu.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.483087]
+pref-00570,content,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp24.135, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.330827, 0.211735]"
+pref-00570,hybrid,"Tolong rekomendasikan kategori makanan, disajikan hangat, budget maksimal Rp24.135, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.448447, 0.356724]"
+pref-00572,content,"Saya ingin menu budget maksimal Rp24.293, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-01""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Es Kopi Susu,"[0.388831, 0.07, 0.0]"
+pref-00572,hybrid,"Saya ingin menu budget maksimal Rp24.293, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08"", ""menu-06""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet | Pisang Goreng Keju,"[0.49485, 0.243336, 0.2]"
+pref-00578,content,"Carikan saya kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp31.218, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.442521]
+pref-00578,hybrid,"Carikan saya kategori snack, disajikan hangat, kemanisan tinggi, budget maksimal Rp31.218, rasa pisang.","[""menu-06""]","[""menu-06""]",Pisang Goreng Keju,[0.554017]
+pref-00585,content,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.435, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.433297]
+pref-00585,hybrid,"Saya ingin menu kategori non-kopi, disajikan dingin, kemanisan tinggi, budget maksimal Rp14.435, rasa teh.","[""menu-04""]","[""menu-04""]",Es Teh Tarik,[0.545501]
+pref-00588,content,"Tolong rekomendasikan kategori makanan, budget maksimal Rp28.010, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.388831, 0.07]"
+pref-00588,hybrid,"Tolong rekomendasikan kategori makanan, budget maksimal Rp28.010, rasa nasi.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.49485, 0.243336]"
+pref-00590,content,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp31.995, rasa matcha.","[""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.34595, 0.041198]"
+pref-00590,hybrid,"Carikan saya disajikan dingin, kemanisan sedang, budget maksimal Rp31.995, rasa matcha.","[""menu-05""]","[""menu-05"", ""menu-01""]",Matcha Latte Dingin | Es Kopi Susu,"[0.463183, 0.227818]"
+pref-00595,content,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.071, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.330827, 0.211735]"
+pref-00595,hybrid,"Saya ingin menu kategori makanan, disajikan hangat, budget maksimal Rp24.071, rasa gurih.","[""menu-08"", ""menu-09""]","[""menu-09"", ""menu-08""]",Nasi Goreng Warkop | Indomie Goreng Telur Kornet,"[0.448447, 0.356724]"

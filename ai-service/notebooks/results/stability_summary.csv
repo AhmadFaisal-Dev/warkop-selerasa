@@ -1,0 +1,13 @@
+model,scenario,mean_jaccard_at_3,min_jaccard_at_3,mean_recommendation_count,tested_queries
+content,budget_minus_1000,0.8483333333333333,0.0,1.24,100
+content,budget_plus_1000,0.985,0.5,1.48,100
+content,drop_category,0.7733333333333333,0.3333333333333333,2.0,100
+content,drop_sweetness,0.8966666666666667,0.5,1.69,100
+content,drop_temperature,0.9516666666666667,0.3333333333333333,1.55,100
+content,incomplete_optional_filters,0.5166666666666666,0.25,2.83,100
+hybrid,budget_minus_1000,0.8483333333333333,0.0,1.24,100
+hybrid,budget_plus_1000,0.985,0.5,1.48,100
+hybrid,drop_category,0.7733333333333333,0.3333333333333333,2.0,100
+hybrid,drop_sweetness,0.8925,0.25,1.69,100
+hybrid,drop_temperature,0.9516666666666667,0.3333333333333333,1.55,100
+hybrid,incomplete_optional_filters,0.5083333333333333,0.25,2.83,100

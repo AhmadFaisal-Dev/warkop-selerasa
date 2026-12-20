@@ -1,0 +1,10 @@
+menu_id,name,category,price_idr,description,image_url,is_active,is_available,is_favorite,temperature_profile,sweetness_level,flavor_profile,data_status,attribute_source
+menu-01,Es Kopi Susu,Kopi,18000,Espresso robusta pilihan dipadu susu segar dan gula aren khas warkop.,,true,true,true,Dingin,Sedang,"kopi|susu|manis|creamy",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-02,Kopi Tubruk Selerasa,Kopi,12000,Seduhan kopi hitam klasik beraroma pekat dengan ampas halus.,,true,true,false,Panas,Rendah,"kopi|pekat|pahit",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-03,Americano Dingin,Kopi,16000,Double shot espresso disajikan dingin dengan rasa bersih dan segar.,,true,false,false,Dingin,Rendah,"kopi|segar|pahit",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-04,Es Teh Tarik,Non-Kopi,14000,Teh hitam seduh pekat dikocok bersama susu kental manis hingga berbusa.,,true,true,true,Dingin,Tinggi,"teh|susu|manis|creamy",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-05,Matcha Latte Dingin,Non-Kopi,20000,Bubuk matcha Jepang lembut berpadu susu creamy dingin tanpa rasa pahit berlebih.,,true,true,false,Dingin,Sedang,"matcha|susu|creamy|lembut",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-06,Pisang Goreng Keju,Snack,15000,Pisang kepok goreng renyah hangat dengan taburan keju parut dan susu manis.,,true,true,true,Hangat,Tinggi,"pisang|renyah|keju|manis",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-07,Roti Bakar Cokelat Keju,Snack,18000,Roti panggang mentega renyah berisi lelehan cokelat meses dan keju cheddar.,,true,false,false,Hangat,Tinggi,"roti|cokelat|keju|manis",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-08,Indomie Goreng Telur Kornet,Makanan,19000,Mie goreng andalan warkop disajikan hangat dengan telur mata sapi dan kornet.,,true,true,false,Hangat,Tidak_Berlaku,"gurih|mie|telur|kornet",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
+menu-09,Nasi Goreng Warkop,Makanan,24000,"Nasi goreng bumbu rempah gurih dengan suwiran ayam, telur orak-arik, dan kerupuk.",,true,true,false,Hangat,Tidak_Berlaku,"gurih|nasi|ayam|rempah",DUMMY_SEMENTARA,ASSUMED_FOR_TESTING
