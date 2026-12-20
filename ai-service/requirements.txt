@@ -1,0 +1,16 @@
+# Core data/model stack
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+
+# FastAPI serving
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.8,<3
+pydantic-settings>=2.4,<3
+httpx>=0.27,<1.0
+python-dotenv>=1.0,<2
+
+# Automated tests
+pytest>=8.0,<10

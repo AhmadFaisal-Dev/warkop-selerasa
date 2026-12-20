@@ -1,0 +1,5 @@
+// Add with the other route imports near the top of server/src/app.js:
+import recommendationRoutes from './routes/recommendationRoutes.js';
+
+// Add with the other app.use route registrations:
+app.use('/api/v1/recommendations', recommendationRoutes);
