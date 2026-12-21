@@ -1,4 +1,3 @@
-import { dummyMenus } from '../data/dummyMenus.js'
 import { clearStaffSession, getStaffToken } from '../utils/auth.js'
 
 const RAW_API_BASE_URL =
@@ -136,65 +135,50 @@ export async function deleteMenu(id) {
   })
 }
 
-// ============================================================================
-// Mock sementara untuk halaman Rekomendasi AI (belum masuk tahap integrasi)
-// ============================================================================
-const mockMenus = dummyMenus.map((menu) => ({ ...menu }))
-
 /**
- * Mock rekomendasi publik.
- * Fase frontend memakai pencocokan kata sederhana.
+ * Meminta rekomendasi menu dari backend (POST /api/v1/recommendations).
+ * Bila dipanggil dengan `{ fallback: true }`, mengambil menu favorit aktif & tersedia
+ * langsung dari katalog live backend (GET /api/v1/menus) tanpa mock lokal.
  */
 export async function getMenuRecommendations(prompt, options = {}) {
-  const activeMenus = mockMenus.filter((menu) => menu.is_active === true)
-  const favorites = activeMenus.filter((menu) => menu.is_favorite === true)
-  const normalizedPrompt = String(prompt ?? '').toLocaleLowerCase('id')
-
   if (options.fallback) {
+    const catalogResponse = await getPublicMenus()
+    const liveMenus = Array.isArray(catalogResponse?.data?.menus)
+      ? catalogResponse.data.menus
+      : []
+
+    const availableMenus = liveMenus.filter(
+      (menu) => menu.is_active !== false && menu.is_available !== false
+    )
+    const favoriteMenus = availableMenus.filter(
+      (menu) => menu.is_favorite === true
+    )
+    const sourceMenus =
+      favoriteMenus.length > 0 ? favoriteMenus : availableMenus
+
     return {
       status: 'success',
       message: 'Menu favorit berhasil dimuat sebagai fallback.',
       data: {
-        recommended_menus: favorites.slice(0, 3).map((menu) => ({
+        recommended_menus: sourceMenus.slice(0, 3).map((menu) => ({
           ...menu,
-          ai_reason: 'Menu ini termasuk favorit pelanggan Warkop Selerasa.',
+          ai_reason: menu.is_favorite
+            ? 'Menu ini termasuk favorit pelanggan Warkop Selerasa.'
+            : `Pilihan ${String(menu.category || 'menu').toLocaleLowerCase('id')} yang sedang tersedia di Warkop Selerasa.`,
         })),
+        is_fallback: true,
       },
     }
   }
 
-  const words = normalizedPrompt
-    .split(/[^a-z0-9]+/i)
-    .filter((word) => word.length > 2)
-
-  const rankedMenus = activeMenus
-    .map((menu) => {
-      const searchableText =
-        `${menu.name} ${menu.category} ${menu.description}`.toLocaleLowerCase('id')
-
-      const matchedWords = words.filter((word) => searchableText.includes(word))
-      const score = matchedWords.length * 2 + (menu.is_favorite ? 1 : 0)
-
-      return { menu, score, matchedWords }
-    })
-    .sort((a, b) => b.score - a.score || b.menu.price - a.menu.price)
-
-  const selectedMenus = rankedMenus.slice(0, 3).map(({ menu, matchedWords }) => ({
-    ...menu,
-    ai_reason: matchedWords.length
-      ? `Pilihan ini sesuai dengan preferensimu, terutama dari ${matchedWords
-          .slice(0, 2)
-          .join(' dan ')}.`
-      : menu.is_favorite
-        ? 'Menu favorit pelanggan yang cocok untuk jadi pilihan aman.'
-        : `Pilihan ${menu.category.toLocaleLowerCase('id')} dengan rasa khas Warkop Selerasa.`,
-  }))
-
-  return {
-    status: 'success',
-    message: 'Rekomendasi menu berhasil diracik.',
-    data: {
-      recommended_menus: selectedMenus,
-    },
+  const requestBody = {
+    prompt: String(prompt ?? '').trim(),
+    ...(options.filters ? { filters: options.filters } : {}),
   }
+
+  return apiRequest('/recommendations', {
+    method: 'POST',
+    body: JSON.stringify(requestBody),
+    ...(options.signal ? { signal: options.signal } : {}),
+  })
 }
