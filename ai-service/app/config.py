@@ -27,8 +27,9 @@ class Settings(BaseSettings):
 
     llm_provider: str = "gemini"
     llm_api_key: str | None = None
-    gemini_model: str = "gemini-3.8-flash"
-    llm_timeout_seconds: float = 8.0
+    gemini_model: str = "gemini-3.5-flash-lite"
+    llm_thinking_level: str | None = None
+    llm_timeout_seconds: float = 12.0
 
     # Optional shared secret between Express and FastAPI. If set, every
     # /api/v1/recommend request must provide X-AI-Service-Token.

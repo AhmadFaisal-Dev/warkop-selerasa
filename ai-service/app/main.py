@@ -1,4 +1,5 @@
 from __future__ import annotations
+from contextlib import AsyncExitStack
 import hmac
 from typing import Annotated, Any
 from fastapi import Depends, FastAPI, Header, HTTPException
@@ -15,6 +16,7 @@ from .validator import (
 from .recommender import deterministic_extract, rank_recommendations
 from .llm_client import (
     LLMUnavailableError,
+    create_llm_http_client,
     explain_recommendations,
     extract_preferences,
     llm_is_enabled,
@@ -96,82 +98,95 @@ async def recommend(request: RecommendRequest) -> RecommendResponse:
     is_fallback = False
     llm_used = False
     extraction_failed = False
+    llm_enabled = llm_is_enabled(settings)
 
-    if request.query_text and llm_is_enabled(settings):
-        try:
-            extracted = await extract_preferences(request.query_text, settings)
-            parsed.update(extracted.model_dump())
-            parsed["preferred_flavors"] = [
-                flavor for flavor in parsed.get("preferred_flavors", [])
-                if flavor in all_flavors
-            ]
-            llm_used = True
-        except LLMUnavailableError as exc:
-            extraction_failed = True
-            is_fallback = True
-            warnings.append(exc.code)
-            fallback_values = deterministic_extract(request.query_text, all_flavors)
-            parsed.update(fallback_values)
-    elif request.query_text:
-        is_fallback = True
-        warnings.append("LLM_NOT_CONFIGURED: deterministic preference parser active")
-        parsed.update(deterministic_extract(request.query_text, all_flavors))
-
-    # Explicit backend-validated filters always override LLM extraction.
-    explicit = {
-        "kategori": request.kategori,
-        "suhu": request.suhu,
-        "kemanisan": request.kemanisan,
-        "max_harga": request.max_harga,
-    }
-    for key, value in explicit.items():
-        if value is not None:
-            parsed[key] = value
-
-    parsed["query_text"] = request.query_text or ""
-    recommendations, ranking_warnings = rank_recommendations(
-        catalog=catalog,
-        preferences=parsed,
-        top_k=request.top_k,
-        model="content",
-    )
-    warnings.extend(ranking_warnings)
-
-    if not recommendations:
-        return RecommendResponse(
-            recommendations=[],
-            assistant_message=_safe_assistant_message(0),
-            model_used=settings.model_version,
-            is_fallback=is_fallback,
-            warnings=sorted(set(warnings)),
+    async with AsyncExitStack() as stack:
+        llm_http_client = (
+            await stack.enter_async_context(create_llm_http_client(settings))
+            if llm_enabled
+            else None
         )
 
-    assistant_message = _safe_assistant_message(len(recommendations))
-    llm_reasons: dict[str, str] = {}
-
-    if llm_is_enabled(settings) and not extraction_failed:
-        try:
-            explanation = await explain_recommendations(
-                query_text=request.query_text or "",
-                preferences=parsed,
-                candidates=recommendations,
-                settings=settings,
-            )
-            raw_items = [item.model_dump() for item in explanation.recommendations]
-            llm_reasons, validation_warnings = validate_llm_explanations(raw_items, recommendations)
-            warnings.extend(validation_warnings)
-            validated_message = validate_assistant_message(explanation.assistant_message)
-            if validated_message:
-                assistant_message = validated_message
-            else:
-                warnings.append("LLM_ASSISTANT_MESSAGE_REJECTED")
-            llm_used = True
-        except LLMUnavailableError as exc:
+        if request.query_text and llm_enabled:
+            try:
+                extracted = await extract_preferences(
+                    request.query_text,
+                    settings,
+                    client=llm_http_client,
+                )
+                parsed.update(extracted.model_dump())
+                parsed["preferred_flavors"] = [
+                    flavor for flavor in parsed.get("preferred_flavors", [])
+                    if flavor in all_flavors
+                ]
+                llm_used = True
+            except LLMUnavailableError as exc:
+                extraction_failed = True
+                is_fallback = True
+                warnings.append(exc.code)
+                fallback_values = deterministic_extract(request.query_text, all_flavors)
+                parsed.update(fallback_values)
+        elif request.query_text:
             is_fallback = True
-            warnings.append(exc.code)
-    elif llm_is_enabled(settings) and extraction_failed:
-        # Avoid a second provider call after extraction has already failed.
-        is_fallback = True
+            warnings.append("LLM_NOT_CONFIGURED: deterministic preference parser active")
+            parsed.update(deterministic_extract(request.query_text, all_flavors))
+
+        # Explicit backend-validated filters always override LLM extraction.
+        explicit = {
+            "kategori": request.kategori,
+            "suhu": request.suhu,
+            "kemanisan": request.kemanisan,
+            "max_harga": request.max_harga,
+        }
+        for key, value in explicit.items():
+            if value is not None:
+                parsed[key] = value
+
+        parsed["query_text"] = request.query_text or ""
+        recommendations, ranking_warnings = rank_recommendations(
+            catalog=catalog,
+            preferences=parsed,
+            top_k=request.top_k,
+            model="content",
+        )
+        warnings.extend(ranking_warnings)
+
+        if not recommendations:
+            return RecommendResponse(
+                recommendations=[],
+                assistant_message=_safe_assistant_message(0),
+                model_used=settings.model_version,
+                is_fallback=is_fallback,
+                warnings=sorted(set(warnings)),
+            )
+
+        assistant_message = _safe_assistant_message(len(recommendations))
+        llm_reasons: dict[str, str] = {}
+
+        if llm_enabled and not extraction_failed:
+            try:
+                explanation = await explain_recommendations(
+                    query_text=request.query_text or "",
+                    preferences=parsed,
+                    candidates=recommendations,
+                    settings=settings,
+                    client=llm_http_client,
+                )
+                raw_items = [item.model_dump() for item in explanation.recommendations]
+                llm_reasons, validation_warnings = validate_llm_explanations(raw_items, recommendations)
+                warnings.extend(validation_warnings)
+                validated_message = validate_assistant_message(explanation.assistant_message)
+                if validated_message:
+                    assistant_message = validated_message
+                else:
+                    warnings.append("LLM_ASSISTANT_MESSAGE_REJECTED")
+                llm_used = True
+            except LLMUnavailableError as exc:
+                is_fallback = True
+                warnings.append(exc.code)
+        elif llm_enabled and extraction_failed:
+            # Avoid a second provider call after extraction has already failed.
+            is_fallback = True
 
     response_items: list[RecommendationItem] = []
     for item in recommendations:

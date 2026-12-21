@@ -1,5 +1,6 @@
 from __future__ import annotations
 import json
+import time
 from typing import Any
 import httpx
 from pydantic import BaseModel, Field, ValidationError
@@ -62,9 +63,55 @@ def _extract_output_text(payload: dict[str, Any]) -> str:
     raise LLMUnavailableError("LLM_EMPTY_RESPONSE")
 
 
-async def _request_structured_json(prompt: str, schema: dict[str, Any], settings: Settings) -> dict[str, Any]:
+def build_llm_timeout(settings: Settings) -> httpx.Timeout:
+    return httpx.Timeout(float(settings.llm_timeout_seconds))
+
+
+def create_llm_http_client(settings: Settings) -> httpx.AsyncClient:
+    return httpx.AsyncClient(timeout=build_llm_timeout(settings))
+
+
+def _build_generation_config(settings: Settings, max_output_tokens: int) -> dict[str, Any]:
+    gen_config: dict[str, Any] = {
+        "temperature": 0.2,
+        "max_output_tokens": max_output_tokens,
+    }
+    explicit_level = (settings.llm_thinking_level or "").strip().lower()
+    model_lower = settings.gemini_model.strip().lower()
+
+    if explicit_level in {"off", "none"}:
+        return gen_config
+    if explicit_level:
+        gen_config["thinking_level"] = explicit_level
+        return gen_config
+
+    if model_lower.startswith("gemini-2.5"):
+        gen_config["thinking_budget"] = 0
+    elif "flash-lite" in model_lower:
+        gen_config["thinking_level"] = "minimal"
+    else:
+        # gemini-3.8-flash defaults to "medium" and rejects "minimal";
+        # "low" reduces thinking latency significantly while staying valid.
+        gen_config["thinking_level"] = "low"
+
+    return gen_config
+
+
+async def _request_structured_json(
+    prompt: str,
+    schema: dict[str, Any],
+    settings: Settings,
+    *,
+    client: httpx.AsyncClient | None = None,
+    stage: str = "llm_call",
+    max_output_tokens: int = 512,
+) -> dict[str, Any]:
     if not llm_is_enabled(settings):
         raise LLMUnavailableError("LLM_NOT_CONFIGURED")
+
+    timeout = build_llm_timeout(settings)
+    timeout_seconds = float(settings.llm_timeout_seconds)
+    generation_config = _build_generation_config(settings, max_output_tokens=max_output_tokens)
 
     body = {
         "model": settings.gemini_model,
@@ -74,18 +121,59 @@ async def _request_structured_json(prompt: str, schema: dict[str, Any], settings
             "mime_type": "application/json",
             "schema": schema,
         },
+        "generation_config": generation_config,
     }
     headers = {
         "x-goog-api-key": str(settings.llm_api_key),
         "Content-Type": "application/json",
     }
+    started_at = time.perf_counter()
     try:
-        async with httpx.AsyncClient(timeout=settings.llm_timeout_seconds) as client:
-            response = await client.post(GEMINI_INTERACTIONS_URL, headers=headers, json=body)
+        if client is not None:
+            response = await client.post(
+                GEMINI_INTERACTIONS_URL,
+                headers=headers,
+                json=body,
+                timeout=timeout,
+            )
+        else:
+            async with create_llm_http_client(settings) as temp_client:
+                response = await temp_client.post(
+                    GEMINI_INTERACTIONS_URL,
+                    headers=headers,
+                    json=body,
+                    timeout=timeout,
+                )
     except httpx.TimeoutException as exc:
+        elapsed = time.perf_counter() - started_at
+        thinking_info = generation_config.get(
+            "thinking_level", generation_config.get("thinking_budget", "default")
+        )
+        print(
+            f"[ai-service][LLM_TIMEOUT] stage={stage} model={settings.gemini_model} "
+            f"thinking={thinking_info} elapsed={elapsed:.2f}s "
+            f"timeout_limit={timeout_seconds:.2f}s "
+            f"reason={type(exc).__name__}: {exc or 'request timed out'}",
+            flush=True,
+        )
         raise LLMUnavailableError("LLM_TIMEOUT") from exc
     except httpx.RequestError as exc:
+        elapsed = time.perf_counter() - started_at
+        print(
+            f"[ai-service][LLM_NETWORK_ERROR] stage={stage} model={settings.gemini_model} "
+            f"elapsed={elapsed:.2f}s reason={type(exc).__name__}: {exc}",
+            flush=True,
+        )
         raise LLMUnavailableError("LLM_NETWORK_ERROR") from exc
+
+    if response.status_code >= 400:
+        elapsed = time.perf_counter() - started_at
+        snippet = " ".join(response.text[:240].split())
+        print(
+            f"[ai-service][LLM_HTTP_ERROR] stage={stage} model={settings.gemini_model} "
+            f"status={response.status_code} elapsed={elapsed:.2f}s detail={snippet}",
+            flush=True,
+        )
 
     if response.status_code == 429:
         raise LLMUnavailableError("LLM_QUOTA_OR_RATE_LIMIT")
@@ -106,7 +194,12 @@ async def _request_structured_json(prompt: str, schema: dict[str, Any], settings
         raise LLMUnavailableError("LLM_INVALID_JSON") from exc
 
 
-async def extract_preferences(query_text: str, settings: Settings) -> ExtractedPreferences:
+async def extract_preferences(
+    query_text: str,
+    settings: Settings,
+    *,
+    client: httpx.AsyncClient | None = None,
+) -> ExtractedPreferences:
     schema = {
         "type": "object",
         "properties": {
@@ -129,7 +222,14 @@ Kemanisan valid: Rendah, Sedang, Tinggi.
 Kalimat pelanggan:
 {query_text}
 """
-    raw = await _request_structured_json(prompt, schema, settings)
+    raw = await _request_structured_json(
+        prompt,
+        schema,
+        settings,
+        client=client,
+        stage="extract_preferences",
+        max_output_tokens=256,
+    )
     try:
         extracted = ExtractedPreferences.model_validate(raw)
     except ValidationError as exc:
@@ -148,6 +248,8 @@ async def explain_recommendations(
     preferences: dict[str, Any],
     candidates: list[dict[str, Any]],
     settings: Settings,
+    *,
+    client: httpx.AsyncClient | None = None,
 ) -> ExplanationOutput:
     schema = {
         "type": "object",
@@ -193,7 +295,14 @@ Preferensi yang telah diekstrak: {json.dumps(preferences, ensure_ascii=False)}
 Kalimat pelanggan: {query_text}
 Kandidat katalog: {json.dumps(facts, ensure_ascii=False)}
 """
-    raw = await _request_structured_json(prompt, schema, settings)
+    raw = await _request_structured_json(
+        prompt,
+        schema,
+        settings,
+        client=client,
+        stage="explain_recommendations",
+        max_output_tokens=768,
+    )
     try:
         return ExplanationOutput.model_validate(raw)
     except ValidationError as exc:
