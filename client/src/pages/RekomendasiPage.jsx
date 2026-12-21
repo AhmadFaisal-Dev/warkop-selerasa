@@ -132,6 +132,7 @@ function RekomendasiPage() {
   const [preference, setPreference] = useState('')
   const [selectedMood, setSelectedMood] = useState('')
   const [recommendations, setRecommendations] = useState([])
+  const [assistantMessage, setAssistantMessage] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [hasSearched, setHasSearched] = useState(false)
@@ -146,6 +147,7 @@ function RekomendasiPage() {
     setPreference('')
     setSelectedMood('')
     setRecommendations([])
+    setAssistantMessage('')
     setError('')
     setHasSearched(false)
   }
@@ -166,6 +168,7 @@ function RekomendasiPage() {
 
     setLoading(true)
     setError('')
+    setAssistantMessage('')
     setHasSearched(true)
 
     try {
@@ -180,7 +183,17 @@ function RekomendasiPage() {
         )
       }
 
+      const backendMessage =
+        typeof response.data?.assistant_message === 'string' &&
+        response.data.assistant_message.trim() !== ''
+          ? response.data.assistant_message.trim()
+          : typeof response.message === 'string' &&
+              response.message.trim() !== ''
+            ? response.message.trim()
+            : ''
+
       setRecommendations(response.data.recommended_menus)
+      setAssistantMessage(backendMessage)
     } catch {
       // Jika rekomendasi gagal, tampilkan menu favorit sebagai alternatif.
       try {
@@ -362,7 +375,8 @@ function RekomendasiPage() {
               </div>
             ) : (
               <p className="mb-3 rounded-xl border border-border-default bg-surface-subtle px-4 py-3 text-[12px] leading-5 text-ink-secondary">
-                Rekomendasi diracik berdasarkan preferensimu.
+                {assistantMessage ||
+                  'Rekomendasi diracik berdasarkan preferensimu.'}
               </p>
             )}
 
@@ -386,6 +400,50 @@ function RekomendasiPage() {
             </div>
           </section>
         )}
+
+        {!loading &&
+          hasSearched &&
+          recommendations.length === 0 &&
+          !error && (
+            <section
+              role="status"
+              aria-labelledby="empty-results-heading"
+              className="mt-6 rounded-2xl border border-border-default bg-surface-card p-6 text-center"
+            >
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-surface-subtle text-ink-secondary">
+                <CupIcon className="h-6 w-6" />
+              </div>
+
+              <h2
+                id="empty-results-heading"
+                className="text-base font-bold text-ink-primary"
+              >
+                Belum ada rekomendasi yang pas
+              </h2>
+
+              <p className="mt-2 text-[13px] leading-5 text-ink-secondary">
+                {assistantMessage ||
+                  'Belum ada menu yang cocok dengan preferensi tersebut. Coba ubah kata kunci atau lihat katalog lengkap.'}
+              </p>
+
+              <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+                <button
+                  type="button"
+                  onClick={resetForm}
+                  className="inline-flex h-10 items-center justify-center rounded-[10px] border border-border-default bg-surface-card px-4 text-xs font-semibold text-ink-secondary transition-colors hover:bg-surface-base"
+                >
+                  Ubah Preferensi
+                </button>
+
+                <Link
+                  to="/"
+                  className="inline-flex h-10 items-center justify-center rounded-[10px] bg-brand-primary px-4 text-xs font-semibold text-ink-on-dark transition-colors hover:bg-brand-hover"
+                >
+                  Lihat Katalog Menu
+                </Link>
+              </div>
+            </section>
+          )}
 
         {!loading &&
           hasSearched &&
